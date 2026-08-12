@@ -15,6 +15,7 @@
     "primaryAria": "Navegación principal",
     "impact": "Impacto",
     "cases": "Casos",
+    "projects": "Proyectos",
     "experience": "Experiencia",
     "stack": "Stack",
     "contact": "Contacto"
@@ -44,22 +45,22 @@
     "photoAlt": "Retrato profesional de Joseph Moreno Inca",
     "photoCaption": "Producto con criterio técnico y visión de negocio.",
     "signalsAria": "Indicadores destacados",
-    "signalBugs": "bugs validados",
-    "signalCourses": "cursos compartidos",
+    "signalBugs": "incidencias gestionadas",
+    "signalCourses": "ahorro operativo anual",
     "signalAcademic": "rendimiento académico",
-    "footnote": "QA funcional · Datos · Cloudflare · APIs · IA aplicada",
+    "footnote": "Producto · Automatización · n8n · Datos · APIs · IA aplicada",
     "scrollCta": "Explorar impacto"
   },
   "impact": {
     "eyebrow": "Impacto",
     "title": "El trabajo se entiende mejor cuando deja evidencia.",
     "lead": "Resultados de producto, automatización y operaciones digitales reunidos en una sola lectura.",
-    "bugsTitle": "Bugs validados",
-    "bugsText": "Flujos funcionales, estados de UI, regresión e i18n.",
-    "managedTitle": "Resueltos o gestionados",
-    "managedText": "Seguimiento desde la evidencia hasta la validación final.",
-    "criticalTitle": "Casos hipercríticos",
-    "criticalText": "Incidencias con impacto directo en flujos clave.",
+    "bugsTitle": "Incidencias gestionadas",
+    "bugsText": "Detección, documentación y seguimiento funcional y no funcional.",
+    "managedTitle": "Ahorro operativo anual",
+    "managedText": "Mediante un CRM propio que reemplazó la solución anterior.",
+    "criticalTitle": "Diseñado desde cero",
+    "criticalText": "Gestión comercial, relaciones, vistas, formularios y automatizaciones.",
     "coursesTitle": "Cursos compartidos",
     "coursesText": "Automatización serverless con cupones al 100%.",
     "stabilityTitle": "Usuarios beneficiados",
@@ -81,13 +82,13 @@
     "acelera": {
       "tabTitle": "Acelera",
       "tabMeta": "Product Quality",
-      "kicker": "Acelera · Mar 2026 - Actualidad",
-      "title": "Calidad de producto bajo presión operativa real.",
+      "kicker": "Acelera · Feb 2026 - Jul 2026",
+      "title": "Producto, CRM y automatización bajo presión operativa real.",
       "link": "Conocer Acelera",
-      "lead": "Trabajo sobre una plataforma B2B que conecta estrategia, OKRs, KPIs y backlogs. Mi aporte se centra en convertir comportamientos ambiguos en incidencias reproducibles y mejoras verificables.",
-      "challenge": "Flujos críticos con recargas completas, inconsistencias multidioma, estados de UI frágiles y fricción de navegación.",
-      "action": "Reproducción, clasificación por severidad, evidencia clara, validación funcional y regresiva, y seguimiento posterior al fix.",
-      "outcome": "150+ bugs validados, 45+ resueltos o gestionados y 5+ casos hipercríticos atendidos.",
+      "lead": "Construí soluciones para una startup SaaS: un CRM propio, procesos colaborativos, automatizaciones operativas y un sistema verificable de seguimiento de calidad.",
+      "challenge": "Una operación comercial fragmentada, costos elevados de herramientas, tareas manuales y una plataforma que exigía seguimiento continuo de calidad.",
+      "action": "Diseño del CRM, modelado de datos y vistas, automatizaciones con n8n, plantillas, alertas, QA funcional y documentación reproducible.",
+      "outcome": "Ahorro aproximado de USD 12,000 anuales y más de 300 incidencias funcionales y no funcionales detectadas, documentadas y seguidas.",
       "visualAria": "Representación del flujo de calidad de producto",
       "visualStatus": "Evidencia lista",
       "visualFocusLabel": "Criterio de prioridad",
@@ -171,17 +172,89 @@
     "simplexityRole": "Astro · Frontend · UX ejecutiva",
     "aceleraRole": "Astro · i18n · Landing SaaS"
   },
+  "projects": {
+    "eyebrow": "Proyectos",
+    "title": "Productos construidos desde la arquitectura hasta el detalle.",
+    "lead": "Una selección trazada directamente desde mis repositorios: aplicaciones móviles, plataformas empresariales, automatizaciones y experiencias web.",
+    "closet": {
+      "status": "Producto funcional",
+      "title": "Sistema operativo privado para el guardarropa.",
+      "text": "Catálogo offline, outfits explicables, planner, analítica, optimización de armario cápsula y compras conscientes con privacidad local por defecto."
+    },
+    "garden": {
+      "status": "V1 localizada",
+      "title": "Pomodoro gamificado, persistente y offline-first.",
+      "text": "Temporizador resistente a reinicios, cultivos, recompensas, logros, compañeros y estadísticas; todo derivado de estado transaccional local."
+    },
+    "unisync": {
+      "status": "En desarrollo",
+      "title": "Vida universitaria conectada en una sola app.",
+      "text": "Horarios, disponibilidad, amistades por QR, eventos, notificaciones y presencia en campus mediante geofencing y mapas."
+    },
+    "business": {
+      "status": "Core Runtime listo",
+      "title": "Business OS modular y multi-tenant.",
+      "text": "Plataforma empresarial guiada por DDD, contratos API, eventos, permisos, auditoría y quality gates con una constitución técnica explícita."
+    },
+    "action": {
+      "status": "MVP operativo",
+      "title": "ERP/CRM de oportunidades conectado a operación real.",
+      "text": "Interfaz empresarial sobre Teable, autenticación, automatización documental en Drive y flujos n8n protegidos desde servidor."
+    },
+    "simplexity": {
+      "status": "Producción estática",
+      "title": "Migración corporativa de WordPress a Astro.",
+      "text": "Arquitectura de páginas y componentes reutilizables, contenido estructurado, sitemap y entrega automatizada a infraestructura propia."
+    },
+    "napolitan": {
+      "status": "Sitio editorial",
+      "title": "Archivo editorial accesible y orientado a contenido.",
+      "text": "Noticias en Markdown con SEO, RSS, contenido relacionado y un sistema visual derivado de la identidad original."
+    },
+    "logistics": {
+      "status": "Proyecto personal",
+      "name": "Logística & trazabilidad",
+      "title": "Seguimiento operativo de encomiendas entre sedes.",
+      "text": "Registro y trazabilidad de envíos, reportes por colaborador, estados operativos, códigos QR únicos y permisos diferenciados."
+    },
+    "automation": {
+      "status": "Workflows resilientes",
+      "title": "Operaciones conectadas mediante workflows.",
+      "text": "Automatizaciones para Drive, oportunidades, leads y contenido de LinkedIn con plantillas y scripts de endurecimiento."
+    }
+  },
+  "automations": {
+    "eyebrow": "Sistemas de automatización",
+    "title": "Procesos manuales convertidos en flujos observables y recuperables.",
+    "lead": "Descripción pública de capacidades. La implementación omite deliberadamente credenciales, endpoints, identificadores internos, datos de clientes y reglas sensibles.",
+    "drive": {
+      "title": "Estructura documental comercial",
+      "text": "Creación y reutilización de carpetas para cuentas, oportunidades y engagements, con validaciones, ramas de error y respuestas controladas."
+    },
+    "leads": {
+      "title": "Monitoreo de nuevos leads",
+      "text": "Revisión programada de registros, filtrado de oportunidades nuevas y generación automática de alertas accionables."
+    },
+    "content": {
+      "title": "Generación de previews de contenido",
+      "text": "Conversión de frases aprobables en piezas visuales mediante plantillas, exportación de imágenes y devolución del resultado para revisión humana."
+    },
+    "serverless": {
+      "title": "Distribución serverless de oportunidades",
+      "text": "Procesamiento de fuentes públicas, deduplicación persistente y publicación automática de oportunidades educativas verificadas."
+    }
+  },
   "experience": {
     "eyebrow": "Experiencia",
     "title": "Producto, operaciones y comunicación en una misma trayectoria.",
     "lead": "Mi experiencia combina ejecución técnica con una capacidad que considero igual de importante: hacer visible qué ocurre y qué conviene hacer después.",
     "cvCta": "Ver CV completo",
     "acelera": {
-      "date": "Mar 2026 - Actualidad",
+      "date": "Feb 2026 - Jul 2026",
       "role": "Product Developer",
-      "pointOne": "Validación de flujos críticos, regresión, estados de UI y consistencia multidioma.",
-      "pointTwo": "Documentación y seguimiento de incidencias para acelerar decisiones y fixes.",
-      "pointThree": "Trabajo sobre un producto B2B de estrategia, OKRs, KPIs y backlogs."
+      "pointOne": "Diseño y desarrollo desde cero de un CRM para la gestión comercial, reduciendo aproximadamente USD 12,000 anuales en costos operativos.",
+      "pointTwo": "Automatizaciones con n8n para plantillas, alertas y avance de clientes dentro del flujo comercial.",
+      "pointThree": "Más de 300 incidencias funcionales y no funcionales detectadas, documentadas y seguidas."
     },
     "tribu": {
       "date": "Nov 2025 - Dic 2025",

@@ -15,6 +15,7 @@
     "primaryAria": "Primary navigation",
     "impact": "Impact",
     "cases": "Cases",
+    "projects": "Projects",
     "experience": "Experience",
     "stack": "Stack",
     "contact": "Contact"
@@ -44,22 +45,22 @@
     "photoAlt": "Professional portrait of Joseph Moreno Inca",
     "photoCaption": "Product thinking backed by technical judgment and business context.",
     "signalsAria": "Highlighted indicators",
-    "signalBugs": "bugs validated",
-    "signalCourses": "courses shared",
+    "signalBugs": "issues managed",
+    "signalCourses": "annual operating savings",
     "signalAcademic": "academic performance",
-    "footnote": "Functional QA · Data · Cloudflare · APIs · Applied AI",
+    "footnote": "Product · Automation · n8n · Data · APIs · Applied AI",
     "scrollCta": "Explore impact"
   },
   "impact": {
     "eyebrow": "Impact",
     "title": "Work becomes clearer when it leaves evidence.",
     "lead": "Product, automation, and digital operations outcomes brought together in one clear view.",
-    "bugsTitle": "Bugs validated",
-    "bugsText": "Functional flows, UI states, regression, and i18n.",
-    "managedTitle": "Resolved or managed",
-    "managedText": "Follow-up from initial evidence through final validation.",
-    "criticalTitle": "Hypercritical cases",
-    "criticalText": "Issues with direct impact on key product flows.",
+    "bugsTitle": "Issues managed",
+    "bugsText": "Functional and non-functional detection, documentation, and follow-up.",
+    "managedTitle": "Annual operating savings",
+    "managedText": "Through a custom CRM that replaced the previous solution.",
+    "criticalTitle": "Designed from scratch",
+    "criticalText": "Sales management, relationships, views, forms, and automation.",
     "coursesTitle": "Courses shared",
     "coursesText": "Serverless automation with 100% discount coupons.",
     "stabilityTitle": "Users reached",
@@ -81,13 +82,13 @@
     "acelera": {
       "tabTitle": "Acelera",
       "tabMeta": "Product Quality",
-      "kicker": "Acelera · Mar 2026 - Present",
-      "title": "Product quality under real operating pressure.",
+      "kicker": "Acelera · Feb 2026 - Jul 2026",
+      "title": "Product, CRM, and automation under real operating pressure.",
       "link": "Visit Acelera",
-      "lead": "I work on a B2B platform connecting strategy, OKRs, KPIs, and backlogs. My contribution focuses on turning ambiguous behavior into reproducible issues and verifiable improvements.",
-      "challenge": "Critical flows with full-page reloads, multilingual inconsistencies, fragile UI states, and navigation friction.",
-      "action": "Reproduction, severity classification, clear evidence, functional and regression validation, and follow-up after the fix.",
-      "outcome": "150+ bugs validated, 45+ resolved or managed, and 5+ hypercritical cases addressed.",
+      "lead": "I built solutions for a SaaS startup: a custom CRM, collaborative processes, operational automation, and a verifiable quality tracking system.",
+      "challenge": "Fragmented sales operations, high tooling costs, manual tasks, and a platform requiring continuous quality follow-up.",
+      "action": "CRM design, data and view modeling, n8n automation, templates, alerts, functional QA, and reproducible documentation.",
+      "outcome": "Approximately USD 12,000 in annual savings and more than 300 functional and non-functional issues detected, documented, and tracked.",
       "visualAria": "Representation of the product quality workflow",
       "visualStatus": "Evidence ready",
       "visualFocusLabel": "Priority criterion",
@@ -171,17 +172,89 @@
     "simplexityRole": "Astro · Frontend · Executive UX",
     "aceleraRole": "Astro · i18n · SaaS landing"
   },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Products built from architecture down to the details.",
+    "lead": "A selection traced directly from my repositories: mobile apps, business platforms, automations, and web experiences.",
+    "closet": {
+      "status": "Functional product",
+      "title": "A private operating system for your wardrobe.",
+      "text": "Offline catalog, explainable outfits, planning, analytics, capsule optimization, and conscious shopping with local-first privacy."
+    },
+    "garden": {
+      "status": "Localized V1",
+      "title": "A persistent, offline-first gamified Pomodoro.",
+      "text": "A restart-safe timer, crops, rewards, achievements, companions, and statistics, all derived from local transactional state."
+    },
+    "unisync": {
+      "status": "In development",
+      "title": "University life connected in one app.",
+      "text": "Schedules, availability, QR friendships, events, notifications, and campus presence through geofencing and maps."
+    },
+    "business": {
+      "status": "Core Runtime ready",
+      "title": "A modular, multi-tenant Business OS.",
+      "text": "An enterprise platform guided by DDD, API contracts, events, permissions, auditing, and quality gates under an explicit technical constitution."
+    },
+    "action": {
+      "status": "Operational MVP",
+      "title": "An opportunity ERP/CRM connected to real operations.",
+      "text": "An enterprise UI over Teable, authentication, Drive document automation, and protected server-side n8n workflows."
+    },
+    "simplexity": {
+      "status": "Static production",
+      "title": "Corporate migration from WordPress to Astro.",
+      "text": "Reusable page and component architecture, structured content, sitemap, and automated delivery to owned infrastructure."
+    },
+    "napolitan": {
+      "status": "Editorial site",
+      "title": "An accessible, content-led editorial archive.",
+      "text": "Markdown news with SEO, RSS, related content, and a visual system derived from the original identity."
+    },
+    "logistics": {
+      "status": "Personal project",
+      "name": "Logistics & traceability",
+      "title": "Operational parcel tracking across locations.",
+      "text": "Shipment registration and traceability, employee reports, operational statuses, unique QR codes, and differentiated permissions."
+    },
+    "automation": {
+      "status": "Resilient workflows",
+      "title": "Operations connected through workflows.",
+      "text": "Automation for Drive, opportunities, leads, and LinkedIn content with templates and hardening scripts."
+    }
+  },
+  "automations": {
+    "eyebrow": "Automation systems",
+    "title": "Manual processes turned into observable, recoverable workflows.",
+    "lead": "Public capability overview. The implementation deliberately omits credentials, endpoints, internal identifiers, customer data, and sensitive rules.",
+    "drive": {
+      "title": "Commercial document structure",
+      "text": "Folder creation and reuse for accounts, opportunities, and engagements, with validation, error branches, and controlled responses."
+    },
+    "leads": {
+      "title": "New lead monitoring",
+      "text": "Scheduled record checks, filtering of new opportunities, and automatic generation of actionable alerts."
+    },
+    "content": {
+      "title": "Content preview generation",
+      "text": "Approved phrases converted into visual assets through templates, image export, and returned results for human review."
+    },
+    "serverless": {
+      "title": "Serverless opportunity distribution",
+      "text": "Public-source processing, persistent deduplication, and automatic publishing of verified educational opportunities."
+    }
+  },
   "experience": {
     "eyebrow": "Experience",
     "title": "Product, operations, and communication across one trajectory.",
     "lead": "My experience combines technical execution with an equally important skill: making visible what is happening and what should happen next.",
     "cvCta": "View full resume",
     "acelera": {
-      "date": "Mar 2026 - Present",
+      "date": "Feb 2026 - Jul 2026",
       "role": "Product Developer",
-      "pointOne": "Validation of critical flows, regression, UI states, and multilingual consistency.",
-      "pointTwo": "Issue documentation and follow-up to accelerate decisions and fixes.",
-      "pointThree": "Work on a B2B product for strategy, OKRs, KPIs, and backlogs."
+      "pointOne": "Designed and built a sales CRM from scratch, reducing operating costs by approximately USD 12,000 per year.",
+      "pointTwo": "Built n8n automation for templates, alerts, and customer progression across the sales workflow.",
+      "pointThree": "Detected, documented, and tracked more than 300 functional and non-functional issues."
     },
     "tribu": {
       "date": "Nov 2025 - Dec 2025",
