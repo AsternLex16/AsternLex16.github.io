@@ -1660,6 +1660,14 @@ button {
     color: var(--ink-soft);
 }
 
+.project-card > .project-role {
+    margin: -12px 0 22px;
+    padding-left: 12px;
+    border-left: 2px solid var(--teal);
+    color: var(--muted);
+    font-size: 0.68rem;
+}
+
 .project-architecture {
     display: flex;
     flex-wrap: wrap;
@@ -1697,6 +1705,38 @@ button {
     color: var(--muted);
     font-size: 0.58rem;
     font-weight: 700;
+}
+
+.project-link {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--teal);
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.project-link strong {
+    font-size: 1.25rem;
+    transition: transform 180ms ease;
+}
+
+.project-link:hover strong {
+    transform: translateX(5px);
+}
+
+.project-card-compact {
+    min-height: 330px;
+    background: color-mix(in srgb, var(--surface-soft) 55%, var(--surface));
+}
+
+.project-card-compact .project-heading h3 {
+    font-size: clamp(1.4rem, 1.8vw, 1.75rem);
 }
 
 .automation-showcase {

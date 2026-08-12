@@ -9,12 +9,12 @@
     <meta property="og:url" content="https://ialexis.tech/">
     <meta property="og:title" content="Joseph Moreno Inca | Product Developer" data-i18n-attr="content:meta.ogTitle">
     <meta property="og:description" content="Convierto bugs, datos e IA en mejoras accionables de producto." data-i18n-attr="content:meta.ogDescription">
-    <meta property="og:image" content="https://ialexis.tech/assets/images/og-joseph-moreno.png">
+    <meta property="og:image" content="https://ialexis.tech/assets/images/og-joseph-moreno-v2.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Joseph Moreno Inca · Product Developer">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://ialexis.tech/assets/images/og-joseph-moreno.png">
+    <meta name="twitter:image" content="https://ialexis.tech/assets/images/og-joseph-moreno-v2.png">
     <link rel="canonical" href="https://ialexis.tech/">
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,23 @@
             "alumniOf": {
                 "@type": "CollegeOrUniversity",
                 "name": "Universidad Científica del Sur"
+            },
+            "knowsAbout": [
+                "Product development", "Quality assurance", "Workflow automation", "Flutter", "React", "n8n", "Data analytics"
             }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Selected product work by Joseph Moreno Inca",
+            "itemListElement": [
+                {"@type":"SoftwareApplication","position":1,"name":"ClosetOS","applicationCategory":"LifestyleApplication","url":"https://ialexis.tech/projects.html#closetos"},
+                {"@type":"SoftwareApplication","position":2,"name":"Garden","applicationCategory":"ProductivityApplication","url":"https://ialexis.tech/projects.html#garden"},
+                {"@type":"SoftwareApplication","position":3,"name":"BusinessOS","applicationCategory":"BusinessApplication"},
+                {"@type":"SoftwareApplication","position":4,"name":"ActionNow 3","applicationCategory":"BusinessApplication"}
+            ]
         }
     </script>
 </head>
@@ -529,6 +545,7 @@
                         <p data-i18n="projects.closet.text">Catálogo offline, outfits explicables, planner, analítica, optimización de armario cápsula y compras conscientes con privacidad local por defecto.</p>
                         <div class="project-architecture"><span>Feature-first</span><i></i><span>Riverpod</span><i></i><span>Repository contracts</span><i></i><span>Drift / SQLite</span></div>
                         <div class="project-tools"><span>Flutter</span><span>Dart</span><span>Riverpod</span><span>Drift</span><span>SQLite</span><span>Material 3</span></div>
+                        <a class="project-link" href="projects.html#closetos"><span data-i18n="projects.viewCase">Ver case study</span><strong aria-hidden="true">→</strong></a>
                     </article>
 
                     <article class="project-card project-card-featured reveal">
@@ -537,51 +554,54 @@
                         <p data-i18n="projects.garden.text">Temporizador resistente a reinicios, cultivos, recompensas, logros, compañeros y estadísticas; todo derivado de estado transaccional local.</p>
                         <div class="project-architecture"><span>Timestamp engine</span><i></i><span>Reactive state</span><i></i><span>Atomic rewards</span><i></i><span>SQLite</span></div>
                         <div class="project-tools"><span>Flutter</span><span>Dart</span><span>Riverpod</span><span>Drift</span><span>SQLite</span><span>Local notifications</span></div>
+                        <a class="project-link" href="projects.html#garden"><span data-i18n="projects.viewCase">Ver case study</span><strong aria-hidden="true">→</strong></a>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-compact reveal">
                         <header><span>03 / MOBILE</span><strong data-i18n="projects.unisync.status">En desarrollo</strong></header>
                         <div class="project-heading"><span class="project-monogram blue">US</span><div><p>UniSync</p><h3 data-i18n="projects.unisync.title">Vida universitaria conectada en una sola app.</h3></div></div>
                         <p data-i18n="projects.unisync.text">Horarios, disponibilidad, amistades por QR, eventos, notificaciones y presencia en campus mediante geofencing y mapas.</p>
                         <div class="project-tools"><span>Flutter</span><span>Firebase</span><span>Firestore</span><span>FCM</span><span>Google Maps</span><span>Geofencing</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-featured reveal">
                         <header><span>04 / PLATFORM</span><strong data-i18n="projects.business.status">Core Runtime listo</strong></header>
                         <div class="project-heading"><span class="project-monogram coral">BO</span><div><p>BusinessOS</p><h3 data-i18n="projects.business.title">Business OS modular y multi-tenant.</h3></div></div>
                         <p data-i18n="projects.business.text">Plataforma empresarial guiada por DDD, contratos API, eventos, permisos, auditoría y quality gates con una constitución técnica explícita.</p>
+                        <p class="project-role" data-i18n="projects.business.role">Alcance: arquitectura de producto, contratos y Core Runtime.</p>
                         <div class="project-tools"><span>.NET</span><span>C#</span><span>React</span><span>OpenAPI</span><span>AsyncAPI</span><span>DDD</span><span>Docker</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-featured reveal">
                         <header><span>05 / ERP · CRM</span><strong data-i18n="projects.action.status">MVP operativo</strong></header>
                         <div class="project-heading"><span class="project-monogram">AN</span><div><p>ActionNow 3</p><h3 data-i18n="projects.action.title">ERP/CRM de oportunidades conectado a operación real.</h3></div></div>
                         <p data-i18n="projects.action.text">Interfaz empresarial sobre Teable, autenticación, automatización documental en Drive y flujos n8n protegidos desde servidor.</p>
+                        <p class="project-role" data-i18n="projects.action.role">Alcance: diseño y desarrollo del MVP operativo.</p>
                         <div class="project-tools"><span>Next.js</span><span>TypeScript</span><span>React</span><span>Teable</span><span>PostgreSQL</span><span>n8n</span><span>Docker</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-compact reveal">
                         <header><span>06 / WEB</span><strong data-i18n="projects.simplexity.status">Producción estática</strong></header>
                         <div class="project-heading"><span class="project-monogram blue">SX</span><div><p>SimplexityLab</p><h3 data-i18n="projects.simplexity.title">Migración corporativa de WordPress a Astro.</h3></div></div>
                         <p data-i18n="projects.simplexity.text">Arquitectura de páginas y componentes reutilizables, contenido estructurado, sitemap y entrega automatizada a infraestructura propia.</p>
                         <div class="project-tools"><span>Astro</span><span>TypeScript</span><span>Tailwind CSS</span><span>Bitbucket Pipelines</span><span>DigitalOcean</span><span>Nginx</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-compact reveal">
                         <header><span>07 / WEB</span><strong data-i18n="projects.napolitan.status">Sitio editorial</strong></header>
                         <div class="project-heading"><span class="project-monogram coral">JN</span><div><p>Joe Napolitan</p><h3 data-i18n="projects.napolitan.title">Archivo editorial accesible y orientado a contenido.</h3></div></div>
                         <p data-i18n="projects.napolitan.text">Noticias en Markdown con SEO, RSS, contenido relacionado y un sistema visual derivado de la identidad original.</p>
                         <div class="project-tools"><span>Astro</span><span>TypeScript</span><span>Tailwind CSS</span><span>Content Collections</span><span>RSS</span><span>SEO</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-compact reveal">
                         <header><span>08 / MOBILE</span><strong data-i18n="projects.logistics.status">Proyecto personal</strong></header>
                         <div class="project-heading"><span class="project-monogram blue">QR</span><div><p data-i18n="projects.logistics.name">Logística & trazabilidad</p><h3 data-i18n="projects.logistics.title">Seguimiento operativo de encomiendas entre sedes.</h3></div></div>
                         <p data-i18n="projects.logistics.text">Registro y trazabilidad de envíos, reportes por colaborador, estados operativos, códigos QR únicos y permisos diferenciados.</p>
                         <div class="project-tools"><span>Mobile</span><span>QR</span><span>Authentication</span><span>Roles</span><span>Permissions</span><span>Operational reporting</span></div>
                     </article>
 
-                    <article class="project-card reveal">
+                    <article class="project-card project-card-compact reveal">
                         <header><span>09 / AUTOMATION</span><strong data-i18n="projects.automation.status">Workflows resilientes</strong></header>
                         <div class="project-heading"><span class="project-monogram amber">N8</span><div><p>Acelera Automations</p><h3 data-i18n="projects.automation.title">Operaciones conectadas mediante workflows.</h3></div></div>
                         <p data-i18n="projects.automation.text">Automatizaciones para Drive, oportunidades, leads y contenido de LinkedIn con plantillas y scripts de endurecimiento.</p>
@@ -836,6 +856,7 @@
                     <a class="contact-email" href="mailto:josephmorenoinca@gmail.com">josephmorenoinca@gmail.com</a>
                     <div>
                         <a class="button button-light" href="https://linkedin.com/in/josephinca" target="_blank" rel="noreferrer">LinkedIn</a>
+                        <a class="button button-outline-light" href="https://github.com/AsternLex16" target="_blank" rel="noreferrer">GitHub</a>
                         <a class="button button-outline-light" href="assets/documents/joseph-moreno-cv.pdf" download data-i18n="contact.cvCta">Descargar CV</a>
                     </div>
                     <span data-i18n="contact.location">Lima, Perú · Disponible para oportunidades y colaboraciones</span>

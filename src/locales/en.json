@@ -176,6 +176,7 @@
     "eyebrow": "Projects",
     "title": "Products built from architecture down to the details.",
     "lead": "A selection traced directly from my repositories: mobile apps, business platforms, automations, and web experiences.",
+    "viewCase": "View case study",
     "closet": {
       "status": "Functional product",
       "title": "A private operating system for your wardrobe.",
@@ -194,12 +195,14 @@
     "business": {
       "status": "Core Runtime ready",
       "title": "A modular, multi-tenant Business OS.",
-      "text": "An enterprise platform guided by DDD, API contracts, events, permissions, auditing, and quality gates under an explicit technical constitution."
+      "text": "An enterprise platform guided by DDD, API contracts, events, permissions, auditing, and quality gates under an explicit technical constitution.",
+      "role": "Scope: product architecture, contracts, and Core Runtime."
     },
     "action": {
       "status": "Operational MVP",
       "title": "An opportunity ERP/CRM connected to real operations.",
-      "text": "An enterprise UI over Teable, authentication, Drive document automation, and protected server-side n8n workflows."
+      "text": "An enterprise UI over Teable, authentication, Drive document automation, and protected server-side n8n workflows.",
+      "role": "Scope: design and development of the operational MVP."
     },
     "simplexity": {
       "status": "Static production",
@@ -243,6 +246,72 @@
       "title": "Serverless opportunity distribution",
       "text": "Public-source processing, persistent deduplication, and automatic publishing of verified educational opportunities."
     }
+  },
+  "deepDive": {
+    "metaTitle": "Product case studies | Joseph Moreno Inca",
+    "metaDescription": "ClosetOS and Garden case studies: architecture, technical decisions, and product outcomes by Joseph Moreno Inca.",
+    "backAria": "Back to portfolio",
+    "caseLabel": "Product case studies",
+    "allProjects": "All projects",
+    "heroEyebrow": "Product deep dives · 2026",
+    "heroTitle": "Decisions that turn an idea into a maintainable product.",
+    "heroText": "Two end-to-end products documented without gloss: problem, boundaries, architecture, tradeoffs, and real status.",
+    "backLink": "Back to portfolio",
+    "labels": {
+      "status": "Status",
+      "problem": "Problem",
+      "role": "My responsibility",
+      "outcome": "Outcome",
+      "shipped": "Shipped",
+      "next": "Next frontier"
+    },
+    "closet": {
+      "status": "Functional foundation · active roadmap",
+      "problem": "Clothing, outfits, and purchase decisions live across disconnected places, without wear memory or privacy control.",
+      "role": "End-to-end product: research, architecture, UX, implementation, persistence, and validation.",
+      "outcome": "An offline-first system with functional verticals for wardrobe, outfits, planning, statistics, and conscious shopping.",
+      "visualAria": "ClosetOS functional map",
+      "visualKicker": "My wardrobe",
+      "visualTitle": "Decisions with context",
+      "visualAdd": "Garment",
+      "metricGarments": "active garments",
+      "metricOutfits": "saved outfits",
+      "insight": "Your capsule covers work and weekends.",
+      "insightText": "Deterministic recommendation based on wear, occasion, and color.",
+      "decisionOneTitle": "Privacy as architecture",
+      "decisionOneText": "Photos, metrics, and decisions remain local; there is no analytics SDK, remote authentication, or implicit upload.",
+      "decisionTwoTitle": "Explainable recommendations",
+      "decisionTwoText": "Suggestions use deterministic rules for season, occasion, color, favorites, and underuse.",
+      "decisionThreeTitle": "Replaceable boundaries",
+      "decisionThreeText": "Riverpod depends on repository contracts and Drift stays encapsulated, so future sync does not leak into the UI.",
+      "shipped": "Catalog, local images, search, outfits, planner, reminders, analytics, capsule, and conscious shopping.",
+      "next": "Onboarding, advanced capsule editing, and optional, observable, reversible synchronization."
+    },
+    "garden": {
+      "status": "Functional V1 · ES/EN · offline-first",
+      "problem": "Focus timers often lose continuity and turn motivation into pressure or punishment.",
+      "role": "Product design, timing engine, economy, persistence, accessibility, integrated artwork, and testing.",
+      "outcome": "A Pomodoro that survives restarts and turns real sessions into positive progress, collection, and companionship.",
+      "visualAria": "Garden game system",
+      "visualKicker": "Linked session",
+      "visualTask": "Design without distractions",
+      "visualAction": "Start focus",
+      "loopFocus": "Focus",
+      "loopReward": "Reward",
+      "loopGrow": "Grow",
+      "loopBond": "Bond",
+      "decisionOneTitle": "The timestamp is truth",
+      "decisionOneText": "The timer derives from a persisted target; the visual ticker never decides how much time elapsed.",
+      "decisionTwoTitle": "Atomic rewards",
+      "decisionTwoText": "Session, seed, wallet, and progress are recorded exactly once to prevent duplicates after restarts.",
+      "decisionThreeTitle": "Motivation without punishment",
+      "decisionThreeText": "Companions never get hungry, disappear, or punish inactivity; bonds only move forward.",
+      "shipped": "Recoverable timer, tasks, 16 plots, 40 crops, achievements, statistics, reward wheel, bestiary, and customization.",
+      "next": "Physical-device acceptance, release signing, and final store preparation."
+    },
+    "ctaEyebrow": "A similar problem?",
+    "ctaTitle": "I can turn it into a system that leaves evidence.",
+    "ctaContact": "Let's talk"
   },
   "experience": {
     "eyebrow": "Experience",
