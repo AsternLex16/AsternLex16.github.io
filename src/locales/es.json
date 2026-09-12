@@ -88,7 +88,7 @@
       "lead": "Construí soluciones para una startup SaaS: un CRM propio, procesos colaborativos, automatizaciones operativas y un sistema verificable de seguimiento de calidad.",
       "challenge": "Una operación comercial fragmentada, costos elevados de herramientas, tareas manuales y una plataforma que exigía seguimiento continuo de calidad.",
       "action": "Diseño del CRM, modelado de datos y vistas, automatizaciones con n8n, plantillas, alertas, QA funcional y documentación reproducible.",
-      "outcome": "Ahorro aproximado de USD 12,000 anuales y más de 300 incidencias funcionales y no funcionales detectadas, documentadas y seguidas.",
+      "outcome": "Ahorro aproximado de USD 6,000 anuales y más de 300 incidencias funcionales y no funcionales detectadas, documentadas y seguidas.",
       "visualAria": "Representación del flujo de calidad de producto",
       "visualStatus": "Evidencia lista",
       "visualFocusLabel": "Criterio de prioridad",
@@ -321,7 +321,7 @@
     "acelera": {
       "date": "Feb 2026 - Jul 2026",
       "role": "Product Developer",
-      "pointOne": "Diseño y desarrollo desde cero de un CRM para la gestión comercial, reduciendo aproximadamente USD 12,000 anuales en costos operativos.",
+      "pointOne": "Diseño y desarrollo desde cero de un CRM para la gestión comercial, reduciendo aproximadamente USD 6,000 anuales en costos operativos.",
       "pointTwo": "Automatizaciones con n8n para plantillas, alertas y avance de clientes dentro del flujo comercial.",
       "pointThree": "Más de 300 incidencias funcionales y no funcionales detectadas, documentadas y seguidas."
     },

@@ -88,7 +88,7 @@
       "lead": "I built solutions for a SaaS startup: a custom CRM, collaborative processes, operational automation, and a verifiable quality tracking system.",
       "challenge": "Fragmented sales operations, high tooling costs, manual tasks, and a platform requiring continuous quality follow-up.",
       "action": "CRM design, data and view modeling, n8n automation, templates, alerts, functional QA, and reproducible documentation.",
-      "outcome": "Approximately USD 12,000 in annual savings and more than 300 functional and non-functional issues detected, documented, and tracked.",
+      "outcome": "Approximately USD 6,000 in annual savings and more than 300 functional and non-functional issues detected, documented, and tracked.",
       "visualAria": "Representation of the product quality workflow",
       "visualStatus": "Evidence ready",
       "visualFocusLabel": "Priority criterion",
@@ -321,7 +321,7 @@
     "acelera": {
       "date": "Feb 2026 - Jul 2026",
       "role": "Product Developer",
-      "pointOne": "Designed and built a sales CRM from scratch, reducing operating costs by approximately USD 12,000 per year.",
+      "pointOne": "Designed and built a sales CRM from scratch, reducing operating costs by approximately USD 6,000 per year.",
       "pointTwo": "Built n8n automation for templates, alerts, and customer progression across the sales workflow.",
       "pointThree": "Detected, documented, and tracked more than 300 functional and non-functional issues."
     },
