@@ -58,7 +58,7 @@
 .impact-grid .impact-item strong { color: var(--teal); font-size: clamp(2rem, 3vw, 3rem); }
 .retail p { margin-top: 14px; line-height: 1.7; color: var(--ink-soft); }
 .timeline-body { border-left: 2px solid var(--teal); padding-left: 20px; }
-.tools { padding: 22px; background: var(--teal-soft); border-radius: 16px; margin-bottom: 20px; line-height: 2; }
+.tool-grid > span { text-wrap: balance; overflow-wrap: anywhere; }
 .contact-section { background: #20194b; }
 @media (min-width: 981px) { .main-nav { gap: 15px; } }
 @media (max-width: 760px) {
