@@ -331,10 +331,10 @@
     "holi": {
       "date": "Desde sep. 2026",
       "role": "Asistente de Proyectos TI",
-      "one": "Desarrollé y llevé a producción tres módulos de Odoo 18 para detectar cambios de costo, gestionar devoluciones a proveedores y registrar donaciones de alimentos con sus comprobantes.",
-      "two": "Automaticé en Odoo la revisión de órdenes de compra vencidas y la generación de archivos de precios para balanzas por tienda. También desarrollé una biblioteca de manuales con buscador integrado.",
-      "three": "Con Python y SQL concilié ventas de caja con Odoo y detecté pedidos migrados para evitar duplicarlos al combinar los históricos de Odoo 16 y 18.",
-      "four": "Creé una aplicación de soporte para Windows con Rust y Tauri, la integré con Jira Service Management y desarrollé su módulo de administración en Odoo. Entregué la aplicación para piloto."
+      "one": "Diseñé y desarrollé un conjunto de módulos personalizados en Odoo 18 para Finanzas, Comercial, Compras y Logística, implementando soluciones de control de costos, abastecimiento, inventarios y automatización operativa.",
+      "two": "Desarrollé procesos de ingeniería de datos con Python y PostgreSQL para consolidar históricos de ventas, validar la integridad de información y detectar inconsistencias entre sistemas empresariales.",
+      "three": "Construí una plataforma de soporte para tiendas con Rust, Tauri y SQLite, integrada con Jira Service Management y administrada centralmente desde Odoo, con capacidades de operación sin conexión.",
+      "four": "Gestioné el ciclo de desarrollo de soluciones tecnológicas, desde el análisis de requerimientos con las áreas de negocio hasta las pruebas, despliegues en producción y seguimiento operativo."
     },
     "eyebrow": "Experiencia",
     "title": "Experiencia profesional",

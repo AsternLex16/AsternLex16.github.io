@@ -331,10 +331,10 @@
     "holi": {
       "date": "Since Sep 2026",
       "role": "IT Project Assistant",
-      "one": "Developed and deployed three Odoo 18 modules for cost alerts, supplier returns and food donations. Each workflow links to its supporting records.",
-      "two": "Built Odoo tools to review expired purchase orders, generate scale price files by store and search operating manuals.",
-      "three": "Used Python and SQL to reconcile point-of-sale transactions with Odoo and identify duplicate orders across ERP versions.",
-      "four": "Built a Windows support app in Rust and Tauri, integrated it with Jira Service Management and developed its administration module in Odoo. Delivered the app for pilot testing."
+      "one": "Designed and developed custom Odoo 18 modules for Finance, Sales, Purchasing and Logistics to manage costs, procurement and inventory and automate day-to-day operations.",
+      "two": "Built data pipelines with Python and PostgreSQL to consolidate historical sales data, verify data integrity and detect discrepancies across business systems.",
+      "three": "Built a store support platform with Rust, Tauri and SQLite, integrated with Jira Service Management and centrally managed through Odoo, with offline capabilities.",
+      "four": "Managed the software development lifecycle from requirements analysis with business teams through testing, production deployment and post-launch monitoring."
     },
     "eyebrow": "Experience",
     "title": "Professional experience",
