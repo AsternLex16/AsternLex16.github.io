@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Joseph Moreno Inca | Product Developer",
-    "description": "Portfolio de Joseph Moreno Inca, Product Developer especializado en QA, automatización, datos e IA aplicada a producto.",
-    "ogTitle": "Joseph Moreno Inca | Product Developer",
-    "ogDescription": "Convierto bugs, datos e IA en mejoras accionables de producto."
+    "title": "Joseph Moreno Inca | Software Developer",
+    "description": "Soy desarrollador de software. En Holi Supermercados conecto ventas, inventario y finanzas con Odoo, Python y SQL.",
+    "ogTitle": "Joseph Moreno Inca | Software Developer",
+    "ogDescription": "Software para el día a día de las tiendas."
   },
   "accessibility": {
     "skip": "Saltar al contenido"
@@ -18,7 +18,8 @@
     "projects": "Proyectos",
     "experience": "Experiencia",
     "stack": "Stack",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "education": "Formación"
   },
   "language": {
     "toggleAria": "Cambiar idioma",
@@ -31,15 +32,15 @@
     "darkTitle": "Cambiar a modo claro"
   },
   "hero": {
-    "eyebrow": "Lima, Perú · Product Developer",
-    "statement": "Convierto bugs, datos e IA en mejoras accionables de producto.",
-    "summary": "Product Developer especializado en QA, automatización, análisis de datos e IA aplicada a productos digitales.",
+    "eyebrow": "Lima, Perú · Software y datos",
+    "statement": "Software para el día a día de las tiendas.",
+    "summary": "Soy desarrollador de software. En Holi Supermercados conecto ventas, inventario y finanzas con Odoo, Python y SQL.",
     "casesCta": "Ver case studies",
     "cvCta": "Descargar CV",
     "contactCta": "Contactar",
     "contextAria": "Resumen profesional",
     "focusLabel": "Foco",
-    "focusValue": "Producto, QA y automatización",
+    "focusValue": "Software, datos y retail",
     "educationLabel": "Formación",
     "educationValue": "Ingeniería Empresarial y de Sistemas",
     "photoAlt": "Retrato profesional de Joseph Moreno Inca",
@@ -53,7 +54,7 @@
   },
   "impact": {
     "eyebrow": "Impacto",
-    "title": "El trabajo se entiende mejor cuando deja evidencia.",
+    "title": "Resultados de mi trabajo",
     "lead": "Resultados de producto, automatización y operaciones digitales reunidos en una sola lectura.",
     "bugsTitle": "Incidencias gestionadas",
     "bugsText": "Detección, documentación y seguimiento funcional y no funcional.",
@@ -71,7 +72,7 @@
   },
   "cases": {
     "eyebrow": "Case studies",
-    "title": "Cuatro formas de mejorar un producto real.",
+    "title": "Del problema a la entrega",
     "lead": "Calidad, automatización, operaciones y diseño de sistemas conectados por el mismo criterio: entender antes de construir.",
     "tabsAria": "Casos de estudio",
     "labels": {
@@ -164,7 +165,14 @@
       "journeyOutcomeText": "Menos abandono",
       "resultStability": "alcance de estabilidad",
       "resultFriction": "menos fricción reportada"
-    }
+    },
+    "retail": "Retail · Holi Supermercados",
+    "cost": "Control de costos",
+    "costBody": "Para facilitar la revisión de cambios de costo, desarrollé alertas en Odoo para Finanzas y Comercial. El módulo se puso en producción.",
+    "sales": "Histórico de ventas",
+    "salesBody": "Al unir datos de dos versiones de Odoo, una venta podía aparecer dos veces. Con Python y SQL distinguí pedidos migrados y comprobé la cobertura del histórico.",
+    "support": "Soporte a tiendas",
+    "supportBody": "Para reportar incidencias desde el escritorio, integré una aplicación en Rust y Tauri con Jira Service Management. Entregué la primera versión para un piloto."
   },
   "work": {
     "eyebrow": "Selected web work",
@@ -174,7 +182,7 @@
   },
   "projects": {
     "eyebrow": "Proyectos",
-    "title": "Productos construidos desde la arquitectura hasta el detalle.",
+    "title": "Proyectos personales",
     "lead": "Una selección trazada directamente desde mis repositorios: aplicaciones móviles, plataformas empresariales, automatizaciones y experiencias web.",
     "viewCase": "Ver case study",
     "closet": {
@@ -314,8 +322,15 @@
     "ctaContact": "Conversemos"
   },
   "experience": {
+    "holi": {
+      "date": "Desde sep. 2026",
+      "role": "Desarrollo de software y análisis de datos",
+      "one": "Para facilitar la revisión de cambios de costo, desarrollé alertas en Odoo para Finanzas y Comercial.",
+      "two": "Preparé y validé históricos de ventas entre versiones del ERP.",
+      "three": "Entregué para piloto una aplicación de escritorio integrada con Jira Service Management para reportar incidencias desde tiendas."
+    },
     "eyebrow": "Experiencia",
-    "title": "Producto, operaciones y comunicación en una misma trayectoria.",
+    "title": "Experiencia profesional",
     "lead": "Mi experiencia combina ejecución técnica con una capacidad que considero igual de importante: hacer visible qué ocurre y qué conviene hacer después.",
     "cvCta": "Ver CV completo",
     "acelera": {
@@ -366,7 +381,7 @@
   },
   "stack": {
     "eyebrow": "Stack",
-    "title": "Herramientas elegidas por el problema, no por la moda.",
+    "title": "Tecnologías que utilizo",
     "lead": "Cinco áreas que se conectan para desarrollar, validar, medir y automatizar.",
     "tabsAria": "Áreas de especialidad",
     "qa": {
@@ -419,8 +434,8 @@
   },
   "contact": {
     "eyebrow": "Contacto",
-    "title": "Construyamos producto con mejor calidad, datos y criterio.",
-    "text": "Estoy abierto a conversaciones sobre producto, QA, automatización y analítica aplicada.",
+    "title": "¿Trabajamos juntos?",
+    "text": "Escríbeme para conversar sobre desarrollo de software, datos o automatización.",
     "cvCta": "Descargar CV",
     "location": "Lima, Perú · Disponible para oportunidades y colaboraciones"
   },

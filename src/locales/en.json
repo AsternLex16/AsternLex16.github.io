@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Joseph Moreno Inca | Product Developer",
-    "description": "Portfolio of Joseph Moreno Inca, a Product Developer specializing in QA, automation, data, and AI applied to product.",
-    "ogTitle": "Joseph Moreno Inca | Product Developer",
-    "ogDescription": "I turn bugs, data, and AI into actionable product improvements."
+    "title": "Joseph Moreno Inca | Software Developer",
+    "description": "I’m a software developer at Holi Supermercados. I connect sales, inventory and finance with Odoo, Python and SQL.",
+    "ogTitle": "Joseph Moreno Inca | Software Developer",
+    "ogDescription": "Software for everyday retail operations."
   },
   "accessibility": {
     "skip": "Skip to content"
@@ -18,7 +18,8 @@
     "projects": "Projects",
     "experience": "Experience",
     "stack": "Stack",
-    "contact": "Contact"
+    "contact": "Contact",
+    "education": "Education"
   },
   "language": {
     "toggleAria": "Change language",
@@ -31,15 +32,15 @@
     "darkTitle": "Switch to light mode"
   },
   "hero": {
-    "eyebrow": "Lima, Peru · Product Developer",
-    "statement": "I turn bugs, data, and AI into actionable product improvements.",
-    "summary": "Product Developer specializing in QA, automation, data analysis, and AI applied to digital products.",
+    "eyebrow": "Lima, Peru · Software & data",
+    "statement": "Software for everyday retail operations.",
+    "summary": "I’m a software developer at Holi Supermercados. I connect sales, inventory and finance with Odoo, Python and SQL.",
     "casesCta": "View case studies",
     "cvCta": "Download resume",
     "contactCta": "Contact me",
     "contextAria": "Professional summary",
     "focusLabel": "Focus",
-    "focusValue": "Product, QA, and automation",
+    "focusValue": "Software, data and retail",
     "educationLabel": "Education",
     "educationValue": "Business and Systems Engineering",
     "photoAlt": "Professional portrait of Joseph Moreno Inca",
@@ -53,7 +54,7 @@
   },
   "impact": {
     "eyebrow": "Impact",
-    "title": "Work becomes clearer when it leaves evidence.",
+    "title": "Selected results",
     "lead": "Product, automation, and digital operations outcomes brought together in one clear view.",
     "bugsTitle": "Issues managed",
     "bugsText": "Functional and non-functional detection, documentation, and follow-up.",
@@ -71,7 +72,7 @@
   },
   "cases": {
     "eyebrow": "Case studies",
-    "title": "Four ways to improve a real product.",
+    "title": "From problem to delivery",
     "lead": "Quality, automation, operations, and system design connected by the same principle: understand before building.",
     "tabsAria": "Case studies",
     "labels": {
@@ -164,7 +165,14 @@
       "journeyOutcomeText": "Lower drop-off",
       "resultStability": "stability reach",
       "resultFriction": "less reported friction"
-    }
+    },
+    "retail": "Retail · Holi Supermercados",
+    "cost": "Cost monitoring",
+    "costBody": "I built cost alerts in Odoo so Finance and Sales could review changes. The module went live.",
+    "sales": "Sales history",
+    "salesBody": "Combining two Odoo versions could count a sale twice. I identified migrated orders and checked coverage with Python and SQL.",
+    "support": "Store support",
+    "supportBody": "I integrated a Rust and Tauri desktop app with Jira Service Management so stores could report issues. I delivered the first version for a pilot."
   },
   "work": {
     "eyebrow": "Selected web work",
@@ -174,7 +182,7 @@
   },
   "projects": {
     "eyebrow": "Projects",
-    "title": "Products built from architecture down to the details.",
+    "title": "Personal projects",
     "lead": "A selection traced directly from my repositories: mobile apps, business platforms, automations, and web experiences.",
     "viewCase": "View case study",
     "closet": {
@@ -314,8 +322,15 @@
     "ctaContact": "Let's talk"
   },
   "experience": {
+    "holi": {
+      "date": "Since Sep 2026",
+      "role": "Software development and data analysis",
+      "one": "I built cost alerts in Odoo so Finance and Sales could review changes.",
+      "two": "Prepared and validated sales history across ERP versions.",
+      "three": "Delivered a desktop pilot integrated with Jira Service Management for store incident reporting."
+    },
     "eyebrow": "Experience",
-    "title": "Product, operations, and communication across one trajectory.",
+    "title": "Professional experience",
     "lead": "My experience combines technical execution with an equally important skill: making visible what is happening and what should happen next.",
     "cvCta": "View full resume",
     "acelera": {
@@ -366,7 +381,7 @@
   },
   "stack": {
     "eyebrow": "Stack",
-    "title": "Tools chosen for the problem, not the trend.",
+    "title": "Tools I work with",
     "lead": "Five connected areas for developing, validating, measuring, and automating.",
     "tabsAria": "Areas of expertise",
     "qa": {
@@ -419,8 +434,8 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let us build products with better quality, data, and judgment.",
-    "text": "I am open to conversations about product, QA, automation, and applied analytics.",
+    "title": "Let’s work together",
+    "text": "Get in touch about software development, data or automation.",
     "cvCta": "Download resume",
     "location": "Lima, Peru · Open to opportunities and collaborations"
   },
