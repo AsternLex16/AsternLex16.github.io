@@ -1,3 +1,29 @@
+.education-list .education-item {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    grid-template-areas: "logo date action" "logo details action";
+    gap: 4px 16px;
+}
+.education-item .issuer {
+    grid-area: logo;
+    background: white;
+    border-radius: 10px;
+    padding: 4px;
+    object-fit: contain;
+    border: 1px solid var(--line);
+}
+.education-item > span { grid-area: date; }
+.education-item > div { grid-area: details; }
+.education-item > :is(a,strong) { grid-area: action; }
+@media (max-width: 740px) {
+    .education-list .education-item {
+        grid-template-columns: 40px minmax(0, 1fr);
+        grid-template-areas: "logo date" "logo details" ". action";
+        align-items: start;
+    }
+    .education-item > :is(a,strong) { justify-self: start; margin-top: 6px; }
+    .stack-console .stack-tabs { display: flex; flex-wrap: wrap; }
+    .stack-console .stack-tab { flex: 1 1 32%; min-width: 104px; padding: 12px 6px; }
+}
 :root {
     --bg: #f8f7f2;
     --surface-soft: #eeeef7;

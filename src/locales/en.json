@@ -324,10 +324,10 @@
   "experience": {
     "holi": {
       "date": "Since Sep 2026",
-      "role": "Software development and data analysis",
-      "one": "I built cost alerts in Odoo so Finance and Sales could review changes.",
-      "two": "Prepared and validated sales history across ERP versions.",
-      "three": "Delivered a desktop pilot integrated with Jira Service Management for store incident reporting."
+      "role": "IT Project Assistant",
+      "one": "Built and deployed an Odoo 18 module that alerts Finance and Sales to changes in invoiced product costs.",
+      "two": "Automated sales history extraction with Python and SQL. I cross-checked order IDs across Odoo 16 and 18 to prevent double counting.",
+      "three": "Built a Rust and Tauri desktop app that lets store teams report incidents directly to Jira Service Management. Delivered the first version for pilot testing."
     },
     "eyebrow": "Experience",
     "title": "Professional experience",

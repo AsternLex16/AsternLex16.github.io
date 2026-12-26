@@ -324,10 +324,10 @@
   "experience": {
     "holi": {
       "date": "Desde sep. 2026",
-      "role": "Desarrollo de software y análisis de datos",
-      "one": "Para facilitar la revisión de cambios de costo, desarrollé alertas en Odoo para Finanzas y Comercial.",
-      "two": "Preparé y validé históricos de ventas entre versiones del ERP.",
-      "three": "Entregué para piloto una aplicación de escritorio integrada con Jira Service Management para reportar incidencias desde tiendas."
+      "role": "Asistente de Proyectos TI",
+      "one": "Desarrollé y puse en producción un módulo de Odoo 18 que alerta a Finanzas y Comercial cuando cambia el costo facturado de un producto.",
+      "two": "Automaticé la extracción del histórico de ventas con Python y SQL. Crucé identificadores de Odoo 16 y 18 para detectar pedidos migrados y evitar duplicar ventas en los reportes.",
+      "three": "Creé una aplicación de escritorio en Rust y Tauri para que las tiendas reporten incidencias directamente a Jira Service Management. Entregué la primera versión para pruebas piloto."
     },
     "eyebrow": "Experiencia",
     "title": "Experiencia profesional",
