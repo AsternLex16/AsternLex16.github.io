@@ -426,11 +426,9 @@
     "cisco": {
       "date": "Jul 2025"
     },
-    "languages": {
-      "label": "Languages",
-      "title": "Native Spanish · Functional English",
-      "text": "Cambridge-based training at the UCSUR Language Center; technical reading and functional communication."
-    }
+    "verify": "View credential",
+    "english": "English · B2",
+    "december": "Dec 2026"
   },
   "contact": {
     "eyebrow": "Contact",

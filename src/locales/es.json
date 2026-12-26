@@ -426,11 +426,9 @@
     "cisco": {
       "date": "Jul 2025"
     },
-    "languages": {
-      "label": "Idiomas",
-      "title": "Español nativo · Inglés funcional",
-      "text": "Formación Cambridge en el Centro de Idiomas UCSUR; lectura técnica y comunicación funcional."
-    }
+    "verify": "Ver credencial",
+    "english": "Inglés · Nivel avanzado B2",
+    "december": "Dic 2026"
   },
   "contact": {
     "eyebrow": "Contacto",
