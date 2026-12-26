@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Joseph Moreno Inca | Software Developer",
-    "description": "Soy desarrollador de software. En Holi Supermercados conecto ventas, inventario y finanzas con Odoo, Python y SQL.",
-    "ogTitle": "Joseph Moreno Inca | Software Developer",
-    "ogDescription": "Software para el día a día de las tiendas."
+    "title": "Joseph Moreno Inca | Software Developer · Data & Automation",
+    "description": "Desarrollo soluciones de software, automatizo procesos y transformo datos en herramientas para la toma de decisiones. Combino ingeniería, pensamiento estratégico e inteligencia artificial para resolver problemas reales de negocio.",
+    "ogTitle": "Joseph Moreno Inca | Software Developer · Data & Automation",
+    "ogDescription": "Tecnología que conecta ideas, datos y negocio."
   },
   "accessibility": {
     "skip": "Saltar al contenido"
@@ -32,10 +32,10 @@
     "darkTitle": "Cambiar a modo claro"
   },
   "hero": {
-    "eyebrow": "Lima, Perú · Software y datos",
-    "statement": "Software para el día a día de las tiendas.",
-    "summary": "Soy desarrollador de software. En Holi Supermercados conecto ventas, inventario y finanzas con Odoo, Python y SQL.",
-    "casesCta": "Ver case studies",
+    "eyebrow": "Lima, Perú",
+    "statement": "Tecnología que conecta ideas, datos y negocio.",
+    "summary": "Desarrollo soluciones de software, automatizo procesos y transformo datos en herramientas para la toma de decisiones. Combino ingeniería, pensamiento estratégico e inteligencia artificial para resolver problemas reales de negocio.",
+    "casesCta": "Ver proyectos",
     "cvCta": "Descargar CV",
     "contactCta": "Contactar",
     "contextAria": "Resumen profesional",

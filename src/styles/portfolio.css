@@ -48,6 +48,13 @@
     background: radial-gradient(ellipse at 86% 42%, var(--teal-soft), transparent 57%);
 }
 .hero-grid { align-items: center; gap: clamp(32px, 5vw, 76px); }
+.hero-role {
+    margin: 16px 0 0;
+    font-size: clamp(.9rem, 1.4vw, 1.1rem);
+    font-weight: 700;
+    color: var(--ink-soft);
+    text-wrap: balance;
+}
 .hero-copy { padding: 0; }
 .hero h1, .section h2, .contact-section h2 {
     font-family: Newsreader, Georgia, serif;
