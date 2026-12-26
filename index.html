@@ -187,9 +187,10 @@
                             <span class="timeline-company">Holi Supermercados</span>
                             <h3 data-i18n="experience.holi.role">Asistente de Proyectos TI</h3>
                             <ul>
-                                <li data-i18n="experience.holi.one">Desarrollé y puse en producción un módulo de Odoo 18 que alerta a Finanzas y Comercial cuando cambia el costo facturado de un producto.</li>
-                                <li data-i18n="experience.holi.two">Automaticé la extracción del histórico de ventas con Python y SQL. Crucé identificadores de Odoo 16 y 18 para detectar pedidos migrados y evitar duplicar ventas en los reportes.</li>
-                                <li data-i18n="experience.holi.three">Creé una aplicación de escritorio en Rust y Tauri para que las tiendas reporten incidencias directamente a Jira Service Management. Entregué la primera versión para pruebas piloto.</li>
+                                <li data-i18n="experience.holi.one">Desarrollé y llevé a producción tres módulos de Odoo 18 para detectar cambios de costo, gestionar devoluciones a proveedores y registrar donaciones de alimentos con sus comprobantes.</li>
+                                <li data-i18n="experience.holi.two">Automaticé en Odoo la revisión de órdenes de compra vencidas y la generación de archivos de precios para balanzas por tienda. También desarrollé una biblioteca de manuales con buscador integrado.</li>
+                                <li data-i18n="experience.holi.three">Con Python y SQL concilié ventas de caja con Odoo y detecté pedidos migrados para evitar duplicarlos al combinar los históricos de Odoo 16 y 18.</li>
+                                <li data-i18n="experience.holi.four">Creé una aplicación de soporte para Windows con Rust y Tauri, la integré con Jira Service Management y desarrollé su módulo de administración en Odoo. Entregué la aplicación para piloto.</li>
                             </ul>
                         </div>
                     </article>
@@ -250,7 +251,10 @@
 
                 <h3 class="retail-label" data-i18n="cases.retail">Retail · Holi Supermercados</h3>
                 <div class="retail">
-                    <article><h3 data-i18n="cases.cost">Control de costos</h3><p data-i18n="cases.costBody">Para facilitar la revisión de cambios de costo, desarrollé alertas en Odoo para Finanzas y Comercial. El módulo se puso en producción.</p></article>
+                    <article><h3 data-i18n="cases.cost">Alertas de costos</h3><p data-i18n="cases.costBody">Una bonificación podía hacer que el último costo de compra apareciera como cero. Desarrollé un módulo que contempla descuentos y bonificaciones y permite rastrear cada cambio hasta la factura de origen.</p></article>
+                    <article><h3 data-i18n="cases.inventory">Devoluciones y donaciones</h3><p data-i18n="cases.inventoryBody">Puse en producción dos módulos de inventario. Uno registra el envío de comprobantes a proveedores. El otro agrupa productos y lotes en una sola orden de donación con un comprobante consolidado.</p></article>
+                    <article><h3 data-i18n="cases.orders">Órdenes de compra</h3><p data-i18n="cases.ordersBody">Desarrollé y probé la cancelación programada de órdenes vencidas. Incorporé excepciones para conservar las órdenes con recepciones pendientes o completadas.</p></article>
+                    <article><h3 data-i18n="cases.manuals">Manuales de tienda</h3><p data-i18n="cases.manualsBody">Desarrollé y demostré una biblioteca en Odoo que busca dentro de los títulos e índices de los PDF para localizar procedimientos sin abrir cada manual.</p></article>
                     <article><h3 data-i18n="cases.sales">Histórico de ventas</h3><p data-i18n="cases.salesBody">Al unir datos de dos versiones de Odoo, una venta podía aparecer dos veces. Con Python y SQL distinguí pedidos migrados y comprobé la cobertura del histórico.</p></article>
                     <article><h3 data-i18n="cases.support">Soporte a tiendas</h3><p data-i18n="cases.supportBody">Para reportar incidencias desde el escritorio, integré una aplicación en Rust y Tauri con Jira Service Management. Entregué la primera versión para un piloto.</p></article>
                 </div>

@@ -167,12 +167,18 @@
       "resultFriction": "less reported friction"
     },
     "retail": "Retail · Holi Supermercados",
-    "cost": "Cost monitoring",
-    "costBody": "I built cost alerts in Odoo so Finance and Sales could review changes. The module went live.",
+    "cost": "Purchase cost alerts",
+    "costBody": "Free items could distort the last purchase cost. I built an Odoo module that accounts for discounts and free items and links each price change to its source invoice.",
     "sales": "Sales history",
     "salesBody": "Combining two Odoo versions could count a sale twice. I identified migrated orders and checked coverage with Python and SQL.",
     "support": "Store support",
-    "supportBody": "I integrated a Rust and Tauri desktop app with Jira Service Management so stores could report issues. I delivered the first version for a pilot."
+    "supportBody": "I integrated a Rust and Tauri desktop app with Jira Service Management so stores could report issues. I delivered the first version for a pilot.",
+    "inventory": "Returns and donations",
+    "inventoryBody": "I built two Odoo modules. One tracks receipts sent to suppliers. The other groups multiple products and lots into a single donation receipt.",
+    "orders": "Purchase orders",
+    "ordersBody": "I developed and tested scheduled cancellation of expired orders, preserving orders with pending or completed receipts.",
+    "manuals": "Operating manuals",
+    "manualsBody": "I demonstrated an Odoo library that searches PDF headings and indexes so staff can find a procedure without opening every manual."
   },
   "work": {
     "eyebrow": "Selected web work",
@@ -325,9 +331,10 @@
     "holi": {
       "date": "Since Sep 2026",
       "role": "IT Project Assistant",
-      "one": "Built and deployed an Odoo 18 module that alerts Finance and Sales to changes in invoiced product costs.",
-      "two": "Automated sales history extraction with Python and SQL. I cross-checked order IDs across Odoo 16 and 18 to prevent double counting.",
-      "three": "Built a Rust and Tauri desktop app that lets store teams report incidents directly to Jira Service Management. Delivered the first version for pilot testing."
+      "one": "Developed and deployed three Odoo 18 modules for cost alerts, supplier returns and food donations. Each workflow links to its supporting records.",
+      "two": "Built Odoo tools to review expired purchase orders, generate scale price files by store and search operating manuals.",
+      "three": "Used Python and SQL to reconcile point-of-sale transactions with Odoo and identify duplicate orders across ERP versions.",
+      "four": "Built a Windows support app in Rust and Tauri, integrated it with Jira Service Management and developed its administration module in Odoo. Delivered the app for pilot testing."
     },
     "eyebrow": "Experience",
     "title": "Professional experience",
