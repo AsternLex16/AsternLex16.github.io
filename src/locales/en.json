@@ -385,6 +385,7 @@
     "lead": "Five connected areas for developing, validating, measuring, and automating.",
     "tabsAria": "Areas of expertise",
     "qa": {
+      "jira": "Jira · Project management",
       "tab": "Product & QA",
       "title": "Quality across the complete cycle.",
       "text": "From reproducing an issue to confirming the solution works across states, languages, and adjacent flows."

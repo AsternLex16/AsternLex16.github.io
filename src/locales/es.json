@@ -385,6 +385,7 @@
     "lead": "Cinco áreas que se conectan para desarrollar, validar, medir y automatizar.",
     "tabsAria": "Áreas de especialidad",
     "qa": {
+      "jira": "Jira · Gestión de proyectos",
       "tab": "Producto & QA",
       "title": "Calidad que acompaña el ciclo completo.",
       "text": "Desde reproducir la incidencia hasta comprobar que la solución funciona en estados, idiomas y flujos vecinos."
