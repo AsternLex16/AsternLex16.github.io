@@ -22,7 +22,7 @@ let images = []
 let nextImage = Infinity
 const available = new Map()
 function updateImages() {
-  const now = currentLimaHour()
+  const now = currentLimaTime()
   available.clear()
   nextImage = Infinity
   for(const image of images) {
@@ -57,7 +57,16 @@ function draw() {
     const cell = document.createElement('button')
     cell.textContent = day
     if(day===1) cell.style.gridColumnStart = (month.getUTCDay()+6)%7+1
-    if(day===last) cell.append(' ♥')
+    if(day===last && date>=anniversary(0)) {
+      const heart = document.createElement('a')
+      heart.href = 'aniversario/?mes='+month.toISOString().slice(0,7)
+      heart.textContent = '♥'
+      heart.setAttribute('aria-label','Aniversario de '+months[index]+' de '+year)
+      const pair = document.createElement('div')
+      pair.className = 'pair'
+      pair.append(cell,heart)
+      grid.append(pair)
+    } else grid.append(cell)
     if(date===today) cell.setAttribute('aria-current','date')
     const ready = notes.has(key) || available.has(date)
     cell.disabled = date>today || !ready
@@ -65,7 +74,6 @@ function draw() {
     if(ready && date<=today) cell.classList.add('written')
     cell.setAttribute('aria-label',day+' de '+months[index]+(date>today?' · Próximamente':!ready?' · Sin nota':date<today?' · Con PIN':' · Abrir nota'))
     cell.onclick = ()=>openNote(date,key,day+' de '+months[index]+' de '+year)
-    grid.append(cell)
   }
   document.querySelector('#status').textContent = available.has(today) || notes.has(new Date(today).getUTCDate()+months[new Date(today).getUTCMonth()]+new Date(today).getUTCFullYear()) ? 'Tu carta de hoy está lista ♡' : 'Hoy aún no hay una carta.'
 }
@@ -144,7 +152,7 @@ async function loadNotes() {
 refresh()
 loadNotes().then(loadImages)
 setInterval(()=>{
-  if(nextImage !== Infinity && currentLimaHour() >= nextImage) updateImages()
+  if(nextImage !== Infinity && currentLimaTime() >= nextImage) updateImages()
   if(today!==todayInLima()) {
     refresh()
     loadNotes().then(loadImages)

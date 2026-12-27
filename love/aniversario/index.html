@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Nuestro mes ♡</title>
+<style>
+body{margin:0;background:radial-gradient(ellipse at 80% 20%,#ffd7ce,transparent 60%),#fff6ec;min-height:100svh;color:#702437;font:18px Georgia}
+main{max-width:840px;margin:auto;padding:32px 6%;text-align:center}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;margin-bottom:42px}
+small{font:bold 11px Arial;letter-spacing:3px;text-transform:uppercase}
+h1{font:italic clamp(38px,6vw,66px) Georgia;margin:16px 0 32px;color:#b43851}
+figure{margin:auto;width:fit-content;padding:14px;background:#fffdf8;box-shadow:0 14px 34px #63203226;transform:rotate(-2deg)}
+img{display:block;max-width:100%;max-height:46svh;margin:auto}
+p{font:italic clamp(22px,4vw,30px)/1.4 Georgia;max-width:580px;margin:36px auto}
+</style>
+<main>
+<nav><a href="../#grid">← Nuestro calendario</a><span>Joseph ♥ Valeria</span></nav>
+<small id="date"></small>
+<h1 id="title"></h1>
+<figure><img alt="Un recuerdo de los dos"></figure>
+<p></p>
+<em>Con amor, Joseph ♡</em>
+</main>
+<script src="../fecha.js"></script>
+<script>
+// Para personalizar un mes, guarda su foto aquí y añade su nombre y su frase.
+// Ejemplo: '2026-12': {foto:'diciembre.jpg', frase:'tu sonrisa esa tarde.'}
+const memories = {}
+const phrases = [
+  'cómo me haces sentir en casa, incluso desde lejos.',
+  'las veces que una mirada tuya me hizo reír.',
+  'las ganas que tengo de volver a abrazarte.',
+  'lo bonito que es contarte hasta las cosas más pequeñas de mi día.',
+  'esa sonrisa que tanto me gusta ver en mis fotos.',
+  'lo mucho que me gusta escucharte contar tus historias.',
+  'la suerte que tengo de poder decir «nosotros».'
+]
+const key = new URLSearchParams(location.search).get('mes') || ''
+const date = new Date(key+'-01T00:00:00Z')
+const offset = (date.getUTCFullYear()-2024)*12+date.getUTCMonth()-7
+const last = Date.UTC(date.getUTCFullYear(),date.getUTCMonth()+1,0)
+const title = document.querySelector('#title')
+if(!/^\d{4}-\d{2}$/.test(key) || !Number.isFinite(offset) || offset<0 || last>todayInLima()) {
+  title.textContent = 'Este recuerdo aún está por llegar ♡'
+  document.querySelector('figure').hidden = true
+} else {
+  document.querySelector('#date').textContent = new Date(last).toLocaleDateString('es-PE',{timeZone:'UTC',dateStyle:'long'})
+  title.textContent = offset===0 ? 'El día que empezamos' : offset===1 ? 'Nuestro primer mes' : offset+' meses juntos'
+  const memory = memories[key]
+  document.querySelector('img').src = memory?.foto || '../fotos/'+(offset%7+1)+'.jpeg'
+  document.querySelector('p').textContent = 'De este mes contigo quiero recordar… '+(memory?.frase || phrases[offset%phrases.length])
+}
+</script>
+</html>

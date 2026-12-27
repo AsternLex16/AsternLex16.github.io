@@ -46,6 +46,10 @@ input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radi
 .frame figure{grid-area:1/1}
 #message img{width:100%;max-height:60svh;object-fit:contain}
 #message a{display:block;color:inherit;text-align:center;margin-top:12px}
+#grid .pair{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1}
+#grid .pair button{width:85%;aspect-ratio:auto;line-height:1.2}
+.pair a{color:#b52746;text-decoration:none;line-height:1.1;padding:0 8px;font-size:20px}
+.pair a:hover{transform:scale(1.18)}
 </style>
 <main>
 <div>
@@ -174,7 +178,7 @@ photo.ontouchend = event => {
 }
 </script>
 <script src="fecha.js"></script>
-<script src="horarios.js"></script>
-<script src="calendario.js?v=3"></script>
+<script src="horarios.js?v=4"></script>
+<script src="calendario.js?v=4"></script>
 
 </html>

@@ -1,11 +1,11 @@
 const formatDate = new Intl.DateTimeFormat('es-PE',{timeZone:'UTC',dateStyle:'long'})
 const limaClock = new Intl.DateTimeFormat('en-CA',{
-  timeZone:'America/Lima',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',hourCycle:'h23'
+  timeZone:'America/Lima',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',hourCycle:'h23',minute:'numeric',second:'numeric'
 })
 
-function currentLimaHour() {
+function currentLimaTime() {
   const parts = Object.fromEntries(limaClock.formatToParts(new Date()).map(part=>[part.type,Number(part.value)]))
-  return Date.UTC(parts.year,parts.month-1,parts.day,parts.hour)
+  return Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second)
 }
 
 function parseImage(file) {
