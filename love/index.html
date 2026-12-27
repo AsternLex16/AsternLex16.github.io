@@ -15,10 +15,11 @@ p{line-height:1.65;max-width:370px}
 button{cursor:pointer;border:1px solid #ae6570;background:transparent;color:inherit;font:inherit;border-radius:40px;padding:10px 16px}
 .open{background:#88273e;color:white;padding:15px 26px;margin-top:12px}
 button:hover{background:#ad3851;color:white}
-figure{margin:0 auto;width:88%;background:#fffdf7;padding:4%;transform:rotate(4deg);box-shadow:0 16px 35px #64253626,0 0 0 1px #7332;position:relative}
+.frame{grid-template-columns:100%;height:min(110vw,540px);display:grid;place-items:center;container-type:size}
+figure{margin:0 auto;width:94%;background:#fffdf7;padding:4%;transform:rotate(4deg);box-shadow:0 16px 35px #64253626,0 0 0 1px #7332;position:relative}
 figure:before{content:'';position:absolute;top:-12px;left:32%;width:36%;height:35px;background:#e7c79bb0;transform:rotate(-9deg)}
-img{display:block;width:100%;height:auto}
-figcaption{text-align:center;font:italic 22px Georgia;padding:6% 0 2%}
+img{display:block;width:100%;height:auto;max-height:calc(100cqh - 8cqw - 68px);object-fit:contain}
+figcaption{text-align:center;font:italic 22px Georgia;height:68px;display:grid;place-items:center;padding-top:8px}
 nav{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:40px}
 dialog{background:#fff9ee;color:inherit;border:none;padding:32px;width:min(440px,92vw);border-radius:8px}
 dialog::backdrop{background:#45102088}
@@ -50,8 +51,8 @@ input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radi
 <button class="open" onclick="document.querySelector('#letter').showModal()">Lee mi carta &nbsp; ♡</button>
 </div>
 <section aria-label="Nuestros recuerdos">
-<figure><img src="fotos/1.jpeg" alt="Joseph y Valeria"><figcaption aria-live="polite">Mi lugar favorito es contigo</figcaption></figure>
-<nav><button aria-label="Anterior">←</button><small>01 / 07</small><button aria-label="Siguiente">→</button></nav>
+<div class="frame"><figure><img src="fotos/1.jpeg" alt="Joseph y Valeria"><figcaption aria-live="polite">Mi lugar favorito es contigo</figcaption></figure></div>
+<nav><button aria-label="Anterior">←</button><small>01 / 07</small><button id="pause" aria-label="Pausar carrusel">Ⅱ</button><button aria-label="Siguiente">→</button></nav>
 </section>
 </main>
 <div class="calendar">
@@ -112,7 +113,25 @@ discoverPhotos().then(files=>{
 }).catch(()=>console.warn('No se pudo actualizar el álbum'))
 let current = 0
 const photo = document.querySelector('img')
+const pause = document.querySelector('#pause')
+let timer
+let paused = false
+function schedule() {
+  clearTimeout(timer)
+  if (!paused && !document.hidden && photos.length > 1) {
+    timer = setTimeout(()=>move(1), 5000)
+  }
+}
+pause.onclick = () => {
+  paused = !paused
+  pause.textContent = paused ? '▶' : 'Ⅱ'
+  pause.setAttribute('aria-label', paused ? 'Reanudar carrusel' : 'Pausar carrusel')
+  schedule()
+}
+document.addEventListener('visibilitychange',schedule)
+schedule()
 function move(step) {
+  schedule()
   current = (current + step + photos.length) % photos.length
   const file = photos[current]
   const caption = captions[current] || 'Contigo ♡'
@@ -123,7 +142,7 @@ function move(step) {
   document.querySelector('nav small').textContent = [current+1,photos.length].map(n=>String(n).padStart(2,'0')).join(' / ')
 }
 document.querySelector('nav').onclick = event => {
-  if(event.target.matches('button')) move(event.target === event.currentTarget.firstElementChild ? -1 : 1)
+  if(event.target !== pause && event.target.matches('button')) move(event.target === event.currentTarget.firstElementChild ? -1 : 1)
 }
 document.onkeydown = event => {
   if(document.querySelector('dialog[open]')) return
@@ -131,7 +150,8 @@ document.onkeydown = event => {
   if(event.key === 'ArrowRight') move(1)
 }
 photo.onload = () => {
-  photo.parentElement.style.width = Math.min(94, 102 * photo.naturalWidth / photo.naturalHeight) + '%'
+  const ratio = photo.naturalWidth / photo.naturalHeight
+  photo.parentElement.style.width = 'min(94%, calc((100cqh - 8cqw - 68px) * ' + ratio + ' + 8cqw))'
 }
 if(photo.complete && photo.naturalWidth) photo.onload()
 let start
