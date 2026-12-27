@@ -2,6 +2,10 @@
 
 Sitio estático personal de Joseph Moreno Inca.
 
+## Regla de aislamiento
+
+El portfolio y `love/` son proyectos independientes. No vincularlos entre sí ni compartir recursos, código, navegación, estilos o datos. Excluir el entorno personal del sitemap y de los índices del portfolio. Mantener cada cambio dentro del proyecto que corresponda.
+
 ## Estructura
 
 ```text

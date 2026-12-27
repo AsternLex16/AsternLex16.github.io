@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Para ti, mi amor ♡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 75% 40%,#ffdbd4,transparent 58%),#fff6ec;color:#702437;font:18px Georgia,serif}
+main{max-width:1100px;margin:auto;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:7% 5%;gap:6%}
+small{font: bold 11px Arial;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(60px,7vw,100px);font-weight:400;line-height:.97;letter-spacing:-.055em;margin:26px 0}
+em{color:#bc4055}
+p{line-height:1.65;max-width:370px}
+button{cursor:pointer;border:1px solid #ae6570;background:transparent;color:inherit;font:inherit;border-radius:40px;padding:10px 16px}
+.open{background:#88273e;color:white;padding:15px 26px;margin-top:12px}
+button:hover{background:#ad3851;color:white}
+figure{margin:0 auto;width:88%;background:#fffdf7;padding:4%;transform:rotate(4deg);box-shadow:0 16px 35px #64253626,0 0 0 1px #7332;position:relative}
+figure:before{content:'';position:absolute;top:-12px;left:32%;width:36%;height:35px;background:#e7c79bb0;transform:rotate(-9deg)}
+img{display:block;width:100%;height:auto}
+figcaption{text-align:center;font:italic 22px Georgia;padding:6% 0 2%}
+nav{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:40px}
+dialog{background:#fff9ee;color:inherit;border:none;padding:32px;width:min(440px,92vw);border-radius:8px}
+dialog::backdrop{background:#45102088}
+@media(max-width:700px){main{display:block;text-align:center;padding:44px 7%}p{margin:16px auto}section{margin:55px auto 0;max-width:390px}}
+
+.calendar{text-align:center;max-width:580px;margin:auto;padding:20px 16px 80px}
+.calendar p{margin:12px auto}
+#duration{font-size:clamp(24px,5vw,40px);font-style:italic;margin-bottom:8px}
+#days{color:#ac3851}
+.book{background:#fffaf1;border:1px solid #ead1c7;border-radius:20px;margin-top:48px;padding:6%;box-shadow:0 12px 40px #74203210}
+.book nav{margin:22px 0;justify-content:space-between;gap:4px}
+#month{text-transform:capitalize;font-size:22px}
+#grid,.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.week{margin-bottom:12px}
+#grid button{padding:0;aspect-ratio:1;border:none;font-size:clamp(14px,3vw,18px)}
+#grid .past{color:#797475}
+#grid .written{background:#f8ddd8}
+#grid .past.written{background:#eae6e3;color:#605b5b}
+#grid [aria-current]{outline:1px solid #ab3651}
+#grid .written:hover{background:#88273e;color:white}
+button:disabled,button:disabled:hover{cursor:default;background:transparent;opacity:.55;color:inherit}
+input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radius:12px}
+</style>
+<main>
+<div>
+<small>De Joseph &nbsp; ♥ &nbsp; para Valeria</small>
+<h1>Qué suerte<br><em>coincidir<br>contigo.</em></h1>
+<p>Si pudiera guardar un instante para siempre, elegiría uno de esos en los que nos miramos y nos da risa sin decir nada.</p>
+<button class="open" onclick="document.querySelector('#letter').showModal()">Lee mi carta &nbsp; ♡</button>
+</div>
+<section aria-label="Nuestros recuerdos">
+<figure><img src="fotos/1.jpeg" alt="Joseph y Valeria"><figcaption aria-live="polite">Mi lugar favorito es contigo</figcaption></figure>
+<nav><button aria-label="Anterior">←</button><small>01 / 07</small><button aria-label="Siguiente">→</button></nav>
+</section>
+</main>
+<div class="calendar">
+<small>Desde el 31 de agosto de 2024</small>
+<p id="duration"></p>
+<div id="days"></div>
+<div class="book">
+<h2><em>Cartitas para Valeria</em></h2>
+<p id="status" aria-live="polite"></p>
+<nav><button aria-label="Mes anterior" onclick="changeMonth(-1)">←</button>
+<span id="month" aria-live="polite"></span>
+<button aria-label="Mes siguiente" onclick="changeMonth(1)">→</button></nav>
+<small class="week"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></small>
+<div id="grid"></div>
+<p><em>♥ Nuestro aniversario mensual</em></p>
+<small>Las cartas grises se abren con PIN</small>
+</div>
+</div>
+<dialog id="note" aria-labelledby="date">
+<form method="dialog"><button style="float:right" aria-label="Cerrar">×</button></form>
+<h2 id="date"></h2>
+<form id="pin">
+<p>Ingresa el PIN para volver a leer esta carta.</p>
+<input name="code" type="password" inputmode="numeric" maxlength="4" required aria-label="PIN">
+<button>Abrir</button>
+</form>
+<div id="message"></div>
+<p><em>Con amor, Joseph ♡</em></p>
+</dialog>
+<dialog id="letter">
+<form method="dialog"><button style="float:right" aria-label="Cerrar">×</button></form>
+<h2><em>Mi amor,</em></h2>
+<p>A veces me pasa algo bonito en el día y, antes de que termine de pasar, ya estoy pensando en cómo te lo voy a contar.</p>
+<p>Me encanta que seas tú la persona que se me viene a la cabeza. Y me encanta escucharte cuando eres tú quien llega con una historia, sobre todo cuando te gana la risa antes de llegar al final.</p>
+<p>Quiero muchos más días así contigo. Te amo.</p>
+<em>Con todo mi cariño,<br>Joseph ♡</em>
+</dialog>
+<script>
+let photos = Array.from({length:7}, (_,i)=> (i+1)+'.jpeg')
+const captions = ['Mi lugar favorito es contigo','Me quedo con nosotros','Esa sonrisa tuya','Qué bonito tenerte cerca','Un pedacito de nuestra historia','Mi persona favorita','Por mil momentos más']
+async function discoverPhotos() {
+  try {
+    const response = await fetch('fotos.json',{cache:'no-cache'})
+    return await response.json()
+  } catch {
+    // Servidores estáticos sin compilación de Jekyll.
+    const response = await fetch('https://api.github.com/repos/AsternLex16/AsternLex16.github.io/contents/love/fotos',{referrerPolicy:'no-referrer'})
+    if (!response.ok) return []
+    return (await response.json()).map(file=>file.name)
+  }
+}
+discoverPhotos().then(files=>{
+  const names = files.filter(name=>/^[^.].*\.(jpe?g|png|webp|avif|gif)$/i.test(name))
+  if(names.length) {
+    photos = names.sort((a,b)=>a.localeCompare(b,'es',{numeric:true}))
+    move(0)
+  }
+}).catch(()=>console.warn('No se pudo actualizar el álbum'))
+let current = 0
+const photo = document.querySelector('img')
+function move(step) {
+  current = (current + step + photos.length) % photos.length
+  const file = photos[current]
+  const caption = captions[current] || 'Contigo ♡'
+  const description = 'Nuestro recuerdo ' + (current+1)
+  photo.src = 'fotos/' + encodeURIComponent(file)
+  photo.alt = description
+  document.querySelector('figcaption').textContent = caption
+  document.querySelector('nav small').textContent = [current+1,photos.length].map(n=>String(n).padStart(2,'0')).join(' / ')
+}
+document.querySelector('nav').onclick = event => {
+  if(event.target.matches('button')) move(event.target === event.currentTarget.firstElementChild ? -1 : 1)
+}
+document.onkeydown = event => {
+  if(document.querySelector('dialog[open]')) return
+  if(event.key === 'ArrowLeft') move(-1)
+  if(event.key === 'ArrowRight') move(1)
+}
+photo.onload = () => {
+  photo.parentElement.style.width = Math.min(94, 102 * photo.naturalWidth / photo.naturalHeight) + '%'
+}
+if(photo.complete && photo.naturalWidth) photo.onload()
+let start
+photo.ontouchstart = event => start = event.touches[0].clientX
+photo.ontouchend = event => {
+  const distance = start - event.changedTouches[0].clientX
+  if(Math.abs(distance)>40) move(Math.sign(distance))
+}
+</script>
+<script src="calendario.js"></script>
+</html>
