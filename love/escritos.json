@@ -1,0 +1,4 @@
+---
+layout: null
+---
+[{% for file in site.static_files %}{% if file.path contains '/love/escritos/' %}{{ file.name | jsonify }},{% endif %}{% endfor %}null]

@@ -84,6 +84,7 @@ function refresh() {
       month.setUTCDate(1)
     }
     today = now
+    if (document.querySelector("#gallery").open) renderGallery()
   }
   const units = ['año','mes','día']
   document.querySelector('#duration').textContent = elapsed(today).map((n,i)=>

@@ -42,13 +42,22 @@ dialog::backdrop{background:#45102088}
 #grid .written:hover{background:#88273e;color:white}
 button:disabled,button:disabled:hover{cursor:default;background:transparent;opacity:.55;color:inherit}
 input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radius:12px}
+
+.frame figure{grid-area:1/1}
+#gallery{width:min(860px,94vw);text-align:center}
+#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:20px}
+#tiles button{background:#fffdf7;color:inherit;padding:10px;border-radius:4px;box-shadow:0 6px 14px #64253615}
+#tiles img{height:230px;object-fit:contain;margin-bottom:12px}
+#viewer{width:min(760px,96vw);text-align:center;padding:16px}
+#viewer img{max-height:70svh;clear:both;margin:auto}
+#viewer a{display:inline-block;text-decoration:none;border-radius:30px}
 </style>
 <main>
 <div>
 <small>De Joseph &nbsp; ♥ &nbsp; para Valeria</small>
 <h1>Qué suerte<br><em>coincidir<br>contigo.</em></h1>
 <p>Si pudiera guardar un instante para siempre, elegiría uno de esos en los que nos miramos y nos da risa sin decir nada.</p>
-<button class="open" onclick="document.querySelector('#letter').showModal()">Lee mi carta &nbsp; ♡</button>
+<button class="open" onclick="openGallery()">Escritos</button>
 </div>
 <section aria-label="Nuestros recuerdos">
 <div class="frame"><figure><img src="fotos/1.jpeg" alt="Joseph y Valeria"><figcaption aria-live="polite">Mi lugar favorito es contigo</figcaption></figure></div>
@@ -82,13 +91,15 @@ input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radi
 <div id="message"></div>
 <p><em>Con amor, Joseph ♡</em></p>
 </dialog>
-<dialog id="letter">
+<dialog id="gallery" aria-labelledby="heading">
 <form method="dialog"><button style="float:right" aria-label="Cerrar">×</button></form>
-<h2><em>Mi amor,</em></h2>
-<p>A veces me pasa algo bonito en el día y, antes de que termine de pasar, ya estoy pensando en cómo te lo voy a contar.</p>
-<p>Me encanta que seas tú la persona que se me viene a la cabeza. Y me encanta escucharte cuando eres tú quien llega con una historia, sobre todo cuando te gana la risa antes de llegar al final.</p>
-<p>Quiero muchos más días así contigo. Te amo.</p>
-<em>Con todo mi cariño,<br>Joseph ♡</em>
+<h2 id="heading"><em>Escritos para Valeria</em></h2>
+<div id="tiles"></div>
+</dialog>
+<dialog id="viewer" aria-label="Escrito">
+<form method="dialog"><button style="float:right" aria-label="Volver a escritos">×</button></form>
+<img alt="Escrito de Joseph">
+<a class="open" download>Descargar imagen ↓</a>
 </dialog>
 <script>
 let photos = Array.from({length:7}, (_,i)=> (i+1)+'.jpeg')
@@ -112,7 +123,7 @@ discoverPhotos().then(files=>{
   }
 }).catch(()=>console.warn('No se pudo actualizar el álbum'))
 let current = 0
-const photo = document.querySelector('img')
+const photo = document.querySelector('.frame img')
 const pause = document.querySelector('#pause')
 let timer
 let paused = false
@@ -136,9 +147,25 @@ function move(step) {
   const file = photos[current]
   const caption = captions[current] || 'Contigo ♡'
   const description = 'Nuestro recuerdo ' + (current+1)
-  photo.src = 'fotos/' + encodeURIComponent(file)
-  photo.alt = description
-  document.querySelector('figcaption').textContent = caption
+  const url = 'fotos/' + encodeURIComponent(file)
+  if (photo.getAttribute('src') === url) return
+  const next = new Image()
+  next.src = url
+  next.decode().then(()=>{
+    if (photos[current] !== file || photo.getAttribute('src') === url) return
+    const frame = photo.parentElement
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const previous = frame.cloneNode(true)
+      previous.setAttribute('aria-hidden','true')
+      previous.style.pointerEvents = 'none'
+      frame.after(previous)
+      previous.animate([{opacity:1},{opacity:0}],{duration:1050,easing:'ease-in-out'}).finished.then(()=>previous.remove())
+      frame.animate([{opacity:0},{opacity:1}],{duration:1050,easing:'ease-in-out'})
+    }
+    photo.src = url
+    photo.alt = description
+    frame.querySelector('figcaption').textContent = caption
+  }).catch(()=>console.warn('No se pudo cargar la foto'))
   document.querySelector('nav small').textContent = [current+1,photos.length].map(n=>String(n).padStart(2,'0')).join(' / ')
 }
 document.querySelector('nav').onclick = event => {
@@ -162,4 +189,5 @@ photo.ontouchend = event => {
 }
 </script>
 <script src="calendario.js"></script>
+<script src="escritos.js"></script>
 </html>
