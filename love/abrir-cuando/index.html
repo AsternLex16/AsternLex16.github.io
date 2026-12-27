@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abrir cuando…</title>
+<style>
+body{background:radial-gradient(ellipse at 70% 25%,#ffdbd4,transparent 60%),#fff6ec;color:#702437;text-align:center;min-height:100svh;margin:0;font:20px/1.5 Georgia}
+main{padding:10vh 6%}
+h1{font:italic clamp(46px,8vw,90px) Georgia}
+button,dialog{font:inherit;color:inherit;background:#fffaf0;border:1px solid #edc8bc;box-shadow:0 12px 32px #61223818}
+button{cursor:pointer;margin:12px;padding:18px;border-radius:6px}
+main button{width:min(260px,85%);min-height:210px}
+main button:before{content:'✉';display:block;font-size:60px;color:#ae3953}
+button:hover{background:#ffe0da}
+dialog{width:min(400px,80vw);border-radius:12px}
+dialog::backdrop{background:#53193288}
+img,audio{max-width:100%;max-height:43svh}
+a{color:inherit;display:inline-block;margin-bottom:30px;text-decoration:none}
+video{width:100%;max-height:64svh;background:#30121b;border-radius:8px}
+</style>
+<main>
+<a href="../">← Volver a nosotros</a><br><small>Joseph ♥ Valeria</small>
+<h1>Abrir cuando…</h1>
+<button hidden>Me extrañes</button>
+<button hidden>Tengas un día difícil</button>
+<button>Necesites reírte</button>
+</main>
+<dialog>
+<form method="dialog"><button aria-label="Cerrar">×</button></form>
+<img alt="Un recuerdo de nosotros">
+<p></p>
+<audio controls hidden></audio>
+<video controls playsinline preload="none" hidden aria-label="Para cuando necesites reírte"></video>
+<em>Con amor, Joseph ♡</em>
+</dialog>
+<script>
+const letters = [
+  ['../fotos/1.jpeg','Vale, si estuviera ahí te abrazaría un poquito más de la cuenta. Mientras tanto, te mando este abrazo para que lo guardes hasta que nos veamos.'],
+  [null,'Mi amor, puedes contarme lo que pasó o podemos quedarnos en silencio un ratito. No tienes que resolverlo todo hoy. Estoy contigo, mi cubito de azúcar.'],
+  [null,'Vale, si te saqué una sonrisa, ya me hiciste el día. ♡']
+]
+const modal = document.querySelector('dialog')
+const audio = document.querySelector('audio')
+document.querySelectorAll('main button').forEach((button,i)=>{
+  button.onclick=()=>{
+    const [file,text] = letters[i]
+    const image = modal.querySelector('img')
+    image.hidden = !file
+    if(file) image.src=file
+    modal.querySelector('p').textContent=text
+    const video = modal.querySelector('video')
+    video.hidden = i!==2
+    if(i===2 && !video.src) video.src='reir1.mp4'
+    audio.hidden = i!==0
+    if(i===0 && !audio.src) audio.src='voz.mp3'
+    modal.showModal()
+  }
+})
+modal.onclose=()=>{
+  audio.pause()
+  const video = modal.querySelector('video')
+  video.pause()
+  video.currentTime = 0
+}
+</script>
+</html>
