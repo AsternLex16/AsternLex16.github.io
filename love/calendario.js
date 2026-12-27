@@ -18,6 +18,33 @@ let today = todayInLima()
 let month = new Date(today)
 month.setUTCDate(1)
 
+let images = []
+let nextImage = Infinity
+const available = new Map()
+function updateImages() {
+  const now = currentLimaHour()
+  available.clear()
+  nextImage = Infinity
+  for(const image of images) {
+    if(image.date > now) {
+      nextImage = Math.min(nextImage,image.date)
+      continue
+    }
+    const day = Math.floor(image.date/86400000)*86400000
+    if(!available.has(day)) available.set(day,[])
+    available.get(day).push(image)
+  }
+  draw()
+}
+async function loadImages() {
+  try {
+    images = (await listImages('escritos.json')).filter(image=>image.date>0)
+    images.sort((a,b)=>a.date-b.date)
+    updateImages()
+  } catch {
+    console.warn('No se pudieron cargar los escritos del calendario')
+  }
+}
 function draw() {
   const year = month.getUTCFullYear()
   const index = month.getUTCMonth()
@@ -32,7 +59,7 @@ function draw() {
     if(day===1) cell.style.gridColumnStart = (month.getUTCDay()+6)%7+1
     if(day===last) cell.append(' ♥')
     if(date===today) cell.setAttribute('aria-current','date')
-    const ready = notes.has(key)
+    const ready = notes.has(key) || available.has(date)
     cell.disabled = date>today || !ready
     cell.className = date<today ? 'past' : ''
     if(ready && date<=today) cell.classList.add('written')
@@ -40,12 +67,28 @@ function draw() {
     cell.onclick = ()=>openNote(date,key,day+' de '+months[index]+' de '+year)
     grid.append(cell)
   }
-  document.querySelector('#status').textContent = notes.has(new Date(today).getUTCDate()+months[new Date(today).getUTCMonth()]+new Date(today).getUTCFullYear()) ? 'Tu carta de hoy está lista ♡' : 'Hoy aún no hay una carta.'
+  document.querySelector('#status').textContent = available.has(today) || notes.has(new Date(today).getUTCDate()+months[new Date(today).getUTCMonth()]+new Date(today).getUTCFullYear()) ? 'Tu carta de hoy está lista ♡' : 'Hoy aún no hay una carta.'
 }
 
 function openNote(date,key,title) {
   const now = todayInLima()
-  if(date>now || !notes.has(key)) return
+  if(date>now || (!notes.has(key) && !available.has(date))) return
+  function showContent() {
+    if(notes.has(key)) {
+      message.append(notes.get(key).cloneNode(true))
+      return
+    }
+    for(const image of available.get(date)) {
+      const link = document.createElement('a')
+      link.href = 'escritos/'+encodeURIComponent(image.file)
+      link.download = image.file
+      const picture = new Image()
+      picture.src = link.href
+      picture.alt = image.label
+      link.append(picture,'Descargar imagen ↓')
+      message.append(link)
+    }
+  }
   document.querySelector('#date').textContent = title
   message.replaceChildren()
   pinForm.reset()
@@ -58,9 +101,9 @@ function openNote(date,key,title) {
       return
     }
     pinForm.hidden = true
-    message.append(notes.get(key).cloneNode(true))
+    showContent()
   }
-  if(date===now) message.append(notes.get(key).cloneNode(true))
+  if(date===now) showContent()
   popup.showModal()
 }
 pinForm.elements.code.oninput = event => event.target.setCustomValidity('')
@@ -90,23 +133,26 @@ async function loadNotes() {
     if(!response.ok) throw Error()
     const doc = new DOMParser().parseFromString(await response.text(),'text/html')
     notes.clear()
-    for(const article of doc.querySelectorAll('article[id]')) notes.set(article.id,article)
+    for(const article of doc.querySelectorAll('article[id]')) {
+      if(article.textContent.trim()) notes.set(article.id,article)
+    }
     draw()
   } catch {
     document.querySelector('#status').textContent = 'No se pudieron cargar las cartas. Recarga la página.'
   }
 }
 refresh()
-loadNotes()
+loadNotes().then(loadImages)
 setInterval(()=>{
+  if(nextImage !== Infinity && currentLimaHour() >= nextImage) updateImages()
   if(today!==todayInLima()) {
     refresh()
-    loadNotes()
+    loadNotes().then(loadImages)
   }
 },1000)
 document.addEventListener('visibilitychange',()=>{
   if(!document.hidden) {
     refresh()
-    loadNotes()
+    loadNotes().then(loadImages)
   }
 })
