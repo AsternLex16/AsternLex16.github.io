@@ -1,11 +1,4 @@
 const months = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ')
-const lima = new Intl.DateTimeFormat('en-CA', {
-  timeZone:'America/Lima', year:'numeric', month:'2-digit', day:'2-digit'
-})
-function todayInLima() {
-  const parts = Object.fromEntries(lima.formatToParts().map(part=>[part.type, Number(part.value)]))
-  return Date.UTC(parts.year, parts.month-1, parts.day)
-}
 function anniversary(offset) {
   return Date.UTC(2024, 8+offset, 0)
 }
@@ -84,7 +77,6 @@ function refresh() {
       month.setUTCDate(1)
     }
     today = now
-    if (document.querySelector("#gallery").open) renderGallery()
   }
   const units = ['año','mes','día']
   document.querySelector('#duration').textContent = elapsed(today).map((n,i)=>

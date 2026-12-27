@@ -13,7 +13,7 @@ h1{font-size:clamp(60px,7vw,100px);font-weight:400;line-height:.97;letter-spacin
 em{color:#bc4055}
 p{line-height:1.65;max-width:370px}
 button{cursor:pointer;border:1px solid #ae6570;background:transparent;color:inherit;font:inherit;border-radius:40px;padding:10px 16px}
-.open{background:#88273e;color:white;padding:15px 26px;margin-top:12px}
+.open{display:inline-block;text-decoration:none;border-radius:40px;background:#88273e;color:white;padding:15px 26px;margin-top:12px}
 button:hover{background:#ad3851;color:white}
 .frame{grid-template-columns:100%;height:min(110vw,540px);display:grid;place-items:center;container-type:size}
 figure{margin:0 auto;width:94%;background:#fffdf7;padding:4%;transform:rotate(4deg);box-shadow:0 16px 35px #64253626,0 0 0 1px #7332;position:relative}
@@ -44,20 +44,13 @@ button:disabled,button:disabled:hover{cursor:default;background:transparent;opac
 input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radius:12px}
 
 .frame figure{grid-area:1/1}
-#gallery{width:min(860px,94vw);text-align:center}
-#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:20px}
-#tiles button{background:#fffdf7;color:inherit;padding:10px;border-radius:4px;box-shadow:0 6px 14px #64253615}
-#tiles img{height:230px;object-fit:contain;margin-bottom:12px}
-#viewer{width:min(760px,96vw);text-align:center;padding:16px}
-#viewer img{max-height:70svh;clear:both;margin:auto}
-#viewer a{display:inline-block;text-decoration:none;border-radius:30px}
 </style>
 <main>
 <div>
 <small>De Joseph &nbsp; ♥ &nbsp; para Valeria</small>
 <h1>Qué suerte<br><em>coincidir<br>contigo.</em></h1>
 <p>Si pudiera guardar un instante para siempre, elegiría uno de esos en los que nos miramos y nos da risa sin decir nada.</p>
-<button class="open" onclick="openGallery()">Escritos</button>
+<a class="open" href="escritos/">Escritos</a>
 </div>
 <section aria-label="Nuestros recuerdos">
 <div class="frame"><figure><img src="fotos/1.jpeg" alt="Joseph y Valeria"><figcaption aria-live="polite">Mi lugar favorito es contigo</figcaption></figure></div>
@@ -90,16 +83,6 @@ input{padding:12px;width:110px;font:inherit;border:1px solid #ae6570;border-radi
 </form>
 <div id="message"></div>
 <p><em>Con amor, Joseph ♡</em></p>
-</dialog>
-<dialog id="gallery" aria-labelledby="heading">
-<form method="dialog"><button style="float:right" aria-label="Cerrar">×</button></form>
-<h2 id="heading"><em>Escritos para Valeria</em></h2>
-<div id="tiles"></div>
-</dialog>
-<dialog id="viewer" aria-label="Escrito">
-<form method="dialog"><button style="float:right" aria-label="Volver a escritos">×</button></form>
-<img alt="Escrito de Joseph">
-<a class="open" download>Descargar imagen ↓</a>
 </dialog>
 <script>
 let photos = Array.from({length:7}, (_,i)=> (i+1)+'.jpeg')
@@ -188,6 +171,7 @@ photo.ontouchend = event => {
   if(Math.abs(distance)>40) move(Math.sign(distance))
 }
 </script>
+<script src="fecha.js"></script>
 <script src="calendario.js"></script>
-<script src="escritos.js"></script>
+
 </html>
