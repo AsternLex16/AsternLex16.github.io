@@ -15,6 +15,7 @@ figure{margin:auto;width:fit-content;padding:14px;background:#fffdf8;box-shadow:
 img{display:block;max-width:100%;max-height:46svh;margin:auto}
 p{font:italic clamp(22px,4vw,30px)/1.4 Georgia;max-width:580px;margin:36px auto}
 </style>
+<link rel="stylesheet" href="fiesta.css">
 <main>
 <nav><a href="../#grid">← Nuestro calendario</a><span>Joseph ♥ Valeria</span></nav>
 <small id="date"></small>
@@ -48,9 +49,15 @@ if(!/^\d{4}-\d{2}$/.test(key) || !Number.isFinite(offset) || offset<0 || last>to
 } else {
   document.querySelector('#date').textContent = new Date(last).toLocaleDateString('es-PE',{timeZone:'UTC',dateStyle:'long'})
   title.textContent = offset===0 ? 'El día que empezamos' : offset===1 ? 'Nuestro primer mes' : offset+' meses juntos'
+  if(key==='2026-12') {
+    const script = document.createElement('script')
+    script.src = 'fiesta.js'
+    document.body.append(script)
+  } else {
   const memory = memories[key]
   document.querySelector('img').src = memory?.foto || '../fotos/'+(offset%7+1)+'.jpeg'
   document.querySelector('p').textContent = 'De este mes contigo quiero recordar… '+(memory?.frase || phrases[offset%phrases.length])
+  }
 }
 </script>
 </html>
