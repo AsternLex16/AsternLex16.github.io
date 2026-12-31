@@ -19,3 +19,17 @@
 #sky span{position:absolute;font:26px Georgia}
 .replay{background:transparent;border:1px solid #ffc7ba;color:inherit;padding:12px 20px;border-radius:30px;font:16px Georgia;margin-top:28px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
+.festive .intro{margin:42px auto;max-width:590px;line-height:1.45}
+.paper{background:#fff6e6;color:#702437;padding:clamp(18px,5vw,56px);max-width:575px;margin:0 auto 28px;box-shadow:0 18px 55px #13071855;outline:1px solid #d5ad94;outline-offset:-9px}
+.paper p{font-size:clamp(18px,2.5vw,21px);margin:0 auto 1.2em}
+.paper strong{display:block;font:italic 1.2em/1.4 Georgia;color:#aa3149;margin-bottom:10px}
+.paper em{color:#96364b;text-align:right;font-size:22px}
+.wish{display:block;margin:auto;background:none;border:0;color:#ffe3bf;cursor:pointer;font:italic 24px Georgia;padding:10px}
+.wish span{display:block;font:48px Georgia;color:#ff91a9;text-shadow:0 0 22px #ff758c99}
+#secret{text-align:center;font-style:italic;color:#ffe4b1}
+@media(prefers-reduced-motion:no-preference){
+  .wish[aria-expanded=false] span{animation:pulse 1.8s ease-in-out infinite}
+  @keyframes pulse{50%{transform:scale(1.12)}}
+  .festive:before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle,#fff7d8 1px,transparent 1.6px) 0 0/117px 133px,radial-gradient(circle,#ffa1b1 1px,transparent 1.6px) 38px 50px/173px 189px;animation:twinkle 3s ease-in-out infinite alternate}
+  @keyframes twinkle{from{opacity:.18}to{opacity:.75}}
+}

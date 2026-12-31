@@ -17,8 +17,7 @@ title.textContent = '¿Te acuerdas de este día?'
 const letter = document.querySelector('p')
 letter.className = 'intro'
 const signature = document.querySelector('em')
-signature.hidden = true
-signature.style.display = 'none'
+signature.remove()
 
 function burst(x,y,color) {
   if(reduced.matches) return
@@ -37,12 +36,13 @@ function burst(x,y,color) {
     ],{duration:1500+Math.random()*500,easing:'ease-out'}).finished.then(()=>particle.remove())
   }
 }
-function celebrate() {
+function celebrate(gold=false) {
   if(reduced.matches) return
-  const colors = ['#ffd68a','#ff91a9','#fff3d3']
+  const colors = gold ? ['#ffe094','#ffb745','#fff5d1'] : ['#ffd68a','#ff91a9','#fff3d3']
   for(const [i,x] of [12,87,30,72,8,94,50].entries()) {
     setTimeout(()=>burst(x,12+(i*23)%62,colors[i%3]),i*520)
   }
+  if(gold) return
   for(let i=0;i<18;i++) {
     const heart = document.createElement('span')
     heart.textContent = '♡'
@@ -59,29 +59,53 @@ async function readLetter() {
   const doc = new DOMParser().parseFromString(await response.text(),'text/html')
   return [...doc.getElementById('31diciembre2026').querySelectorAll('p')]
 }
+function revealWish() {
+  const secret = document.querySelector('#secret')
+  secret.hidden = false
+  this.setAttribute('aria-expanded','true')
+  this.onclick = null
+  celebrate(true)
+  if(!reduced.matches) {
+    secret.animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:850})
+  }
+  secret.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'})
+}
+
 card.onclick = async ()=>{
   card.onclick = null
   card.classList.add('flipped')
   title.textContent = '28 meses juntos'
   celebrate()
+  const paragraphs = await readLetter().catch(()=>[])
+  letter.textContent = 'Si pudiera pedir una cosa hoy día, sería que estes al menos 5 minutos a mi lado, solo para darte un beso como los que nos dimos aquel día en el cine. Te amo mucho moleshi'
+  letter.after(document.querySelector('#final').content.cloneNode(true))
+  const bodyText = document.querySelector('.body-text')
+  if(!paragraphs.length) bodyText.innerHTML = '<p>Feliz aniversario y feliz Año Nuevo, mi cubito de azúcar. ♡</p>'
   const intro = 'De este mes contigo quiero recordar…'
-  const content = readLetter().catch(()=>[])
-  for(const char of intro) {
-    if(!reduced.matches) await new Promise(resolve=>setTimeout(resolve,55))
-    letter.append(char)
-  }
-  const paragraphs = await content
-  if(!paragraphs.length) letter.textContent = 'Feliz aniversario, mi cubito de azúcar. ♡'
   for(const paragraph of paragraphs) {
-    paragraph.textContent = paragraph.textContent.replace(intro,'').trim()
-    signature.before(paragraph)
-    if(!reduced.matches) paragraph.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:850})
+    if(paragraph.textContent.startsWith(intro)) {
+      const heading = document.createElement('strong')
+      heading.textContent = intro
+      paragraph.textContent = paragraph.textContent.slice(intro.length).trim()
+      paragraph.prepend(heading)
+    }
+    bodyText.append(paragraph)
   }
-  signature.hidden = false
-  signature.style.display = ''
+  const wish = document.querySelector('.wish')
+  wish.onclick = revealWish
+  if(reduced.matches) return
+  letter.animate([{opacity:0},{opacity:1}],{delay:650,duration:900,fill:'backwards'})
+  const ending = bodyText.lastElementChild
+  const observer = new IntersectionObserver(records=>{
+    if(records.some(record=>record.isIntersecting)) {
+      observer.disconnect()
+      celebrate()
+    }
+  },{threshold:0.5})
+  observer.observe(ending)
   const replay = document.createElement('button')
   replay.textContent = 'Volver a ver los fuegos artificiales ✧'
   replay.className = 'replay'
-  replay.onclick = celebrate
-  if(!reduced.matches) signature.after(replay)
+  replay.onclick = ()=>celebrate()
+  document.querySelector('#secret').after(replay)
 }

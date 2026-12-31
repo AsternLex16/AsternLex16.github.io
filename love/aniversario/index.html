@@ -15,7 +15,7 @@ figure{margin:auto;width:fit-content;padding:14px;background:#fffdf8;box-shadow:
 img{display:block;max-width:100%;max-height:46svh;margin:auto}
 p{font:italic clamp(22px,4vw,30px)/1.4 Georgia;max-width:580px;margin:36px auto}
 </style>
-<link rel="stylesheet" href="fiesta.css">
+<link rel="stylesheet" href="fiesta.css?v=31">
 <main>
 <nav><a href="../#grid">← Nuestro calendario</a><span>Joseph ♥ Valeria</span></nav>
 <small id="date"></small>
@@ -23,6 +23,14 @@ p{font:italic clamp(22px,4vw,30px)/1.4 Georgia;max-width:580px;margin:36px auto}
 <figure><img alt="Un recuerdo de los dos"></figure>
 <p></p>
 <em>Con amor, Joseph ♡</em>
+<template id="final">
+  <section class="paper">
+    <div class="body-text"></div>
+    <em>Con amor, Joseph ♡</em>
+  </section>
+  <button class="wish" aria-expanded="false" aria-controls="secret"><span aria-hidden="true">♥</span>Pide un deseo conmigo</button>
+  <p id="secret" hidden>Yo ya pedí el mío, que el próximo año estes a mi lado con ese vestido azul con el que fuiste a mi cumpleaños, siempre me gusta verlo porque me encanta como te cae ese color, te amo mucho mi cabellico rebelde.</p>
+</template>
 </main>
 <script src="../fecha.js"></script>
 <script>
@@ -51,7 +59,7 @@ if(!/^\d{4}-\d{2}$/.test(key) || !Number.isFinite(offset) || offset<0 || last>to
   title.textContent = offset===0 ? 'El día que empezamos' : offset===1 ? 'Nuestro primer mes' : offset+' meses juntos'
   if(key==='2026-12') {
     const script = document.createElement('script')
-    script.src = 'fiesta.js'
+    script.src = 'fiesta.js?v=31'
     document.body.append(script)
   } else {
   const memory = memories[key]
